@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>Data Protection Report</title>
+	<atom:link href="https://www.dataprotectionreport.com/feed/" rel="self" type="application/rss+xml" />
+	<link>https://www.dataprotectionreport.com/</link>
+	<description>Data protection legal insight at the speed of technology</description>
+	<lastBuildDate>Mon, 07 Dec 2026 13:59:01 +0000</lastBuildDate>
+	<language>en-US</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	<generator>https://wordpress.org/?v=7.1.5&amp;lxb_maple_bar_source=lxb_maple_bar_source</generator>
+
+<image>
+	<url>https://dataprotectionreport.nortonroseplatform.com/wp-content/uploads/sites/15/2024/02/cropped-admin-ajax-1-32x32.png</url>
+	<title>Data Protection Report</title>
+	<link>https://www.dataprotectionreport.com/</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<item>
+		<title>Policies are not enough: Recent NYDFS $4.75 M and $2M fines</title>
+		<link>https://www.dataprotectionreport.com/2026/12/policies-are-not-enough-recent-nydfs-4-75-m-and-2m-fines/</link>
+		
+		<dc:creator><![CDATA[Susana Medeiros (US), Bhavna Agnihotri (US) and Susan Ross (US)]]></dc:creator>
+		<pubDate>Tue, 08 Dec 2026 06:00:00 +0000</pubDate>
+				<category><![CDATA[Cybersecurity]]></category>
+		<category><![CDATA[MFA]]></category>
+		<category><![CDATA[NYDFS]]></category>
+		<category><![CDATA[over-retention]]></category>
+		<category><![CDATA[Risk Assessment]]></category>
+		<guid isPermaLink="false">https://www.dataprotectionreport.com/?p=6912</guid>
+
+					<description><![CDATA[
+			<p class="wp-block-paragraph">Recent cybersecurity settlements by the New York Department of Financial Services (NYDFS) for lack of reporting, lack of MFA, and over-retention underscore the gap between cybersecurity policies and controls on paper and their effectiveness in practice.&nbsp; On November 19, 2026, NYDFS <a href="https://www.dfs.ny.gov/PR20261119">announced</a> two settlements relating to its <a href="https://www.dfs.ny.gov/system/files/documents/2026/10/NYCRR-part-500-Cybersecurity-Regulation_1.pdf">Cybersecurity Regulation</a> (23 NYCRR Part 500):&nbsp; one with <a href="https://www.dfs.ny.gov/system/files/documents/2026/11/ea20261119-order-rocket-mortgage.pdf">Rocket Mortgage</a> for $2 million and one with <a href="https://www.dfs.ny.gov/system/files/documents/2026/11/ea20261119-mrcooper.pdf">Nationstar Mortgage LLC d/b/a Mr. Cooper</a> for $4.75 million.&nbsp; Because Rocket Mortgage acquired Mr. Cooper, each agreement was signed by Rocket Mortgage.</p>
+<p class="wp-block-paragraph">Although these matters involve mortgage businesses, we see important lessons for insurers and other regulated financial institutions more broadly: cybersecurity should be m [...]]]></description>
+										
+					
+		
+		
+			</item>
+<item>
+		<title>AI and health care – clinic’s ambient audio recordings not discoverable</title>
+		<link>https://www.dataprotectionreport.com/2026/12/ai-and-health-care-clinics-ambient-audio-recordings-not-discoverable/</link>
+		
+		<dc:creator><![CDATA[Jeff Wurzburg (US), Susana Medeiros (US), Susan Ross (US) and Kathleen Rubinstein (US)]]></dc:creator>
+		<pubDate>Mon, 07 Dec 2026 06:00:00 +0000</pubDate>
+				<category><![CDATA[Artificial Intelligence]]></category>
+		<category><![CDATA[AI recording]]></category>
+		<category><![CDATA[ambient listening]]></category>
+		<category><![CDATA[retention]]></category>
+		<guid isPermaLink="false">https://www.dataprotectionreport.com/?p=6909</guid>
+
+					<description><![CDATA[
+			<p class="wp-block-paragraph">On August 7, 2026, a state trial court in Washington ruled that a medical clinic&rsquo;s ambient audio recordings created by a third-party AI tool were not subject to disclosure to a patient under Washington&rsquo;s Uniform Health Care Information Act.&nbsp; (<em>Raphael v. Mantei</em>, Case No. 26-2-01587-06 (Clark Cty, Wash. Aug. 7, 2026).&nbsp;</p>
+<p class="wp-block-paragraph">As healthcare organizations and providers increasingly use AI tools to summarize patient visits and assist clinicians with documentation, they need to consider several issues, including patient notice and consent requirements prior to use, what information is retained by these tools and for how long, whether patients have the right to obtain the original recording or transcription, and how long recordings and other underlying data will be preserved if litigation is reasonably anticipated.</p>
+<p class="wp-block-paragraph"><strong>Background</strong></p>
+<p class="wp-block-paragraph">The Vancouver Clinic, located in Washington state, entered into an agreement with a third-party provider of an AI tool that would make audio recordings of patient visits to assist the [...]]]></description>
+										
+					
+		
+		
+			</item>
+<item>
+		<title>The year AI changed discovery: eDiscovery lessons from 2026</title>
+		<link>https://www.dataprotectionreport.com/2026/12/the-year-ai-changed-discovery-ediscovery-lessons-from-2026/</link>
+		
+		<dc:creator><![CDATA[David Kessler (US), Andrea D&#039;Ambra (US), Susana Medeiros (US) and Ellen Blanchard (US)]]></dc:creator>
+		<pubDate>Thu, 03 Dec 2026 17:55:45 +0000</pubDate>
+				<category><![CDATA[Artificial Intelligence]]></category>
+		<category><![CDATA[document review]]></category>
+		<category><![CDATA[eDiscovery]]></category>
+		<category><![CDATA[privilege]]></category>
+		<category><![CDATA[prompt]]></category>
+		<guid isPermaLink="false">https://www.dataprotectionreport.com/?p=6907</guid>
+
+					<description><![CDATA[
+			<p class="wp-block-paragraph">Happy eDiscovery Day 2026! Today, legal professionals around the globe celebrate eDiscovery Day, where we honor the 2006 amendments to the Federal Rules of Civil Procedure (FRCP) that highlighted a pivotal change to modern discovery by formally recognizing electronically stored information (ESI).</p>
+<p class="wp-block-paragraph">Over the last year, we have watched individuals and organizations use and adopt artificial intelligence more meaningfully and more broadly than years past. As AI grows from a buzzword to a normal part of everyday life, it does not seem hyperbolic to say that AI is changing modern discovery in a way that is just as transformational as the shift to ESI twenty years ago.&nbsp; AI is now integrated into ordinary business infrastructure, and that means we need to consider what this means for preservation, collection, and production of ESI in discovery on the one hand, and how we can deploy AI to enhance legal investigation and litigation outcomes on the other.&nbsp;</p>
+<p class="wp-block-paragraph">What better day than on eDiscovery day to look at the key ways that AI has impacted eDiscovery in 2026 and offer predicti [...]]]></description>
+										
+					
+		
+		
+			</item>
+<item>
+		<title>Happy Cyber Awareness Month</title>
+		<link>https://www.dataprotectionreport.com/2026/10/happy-cyber-awareness-month-2/</link>
+		
+		<dc:creator><![CDATA[Chris Cwalina (US), Will Daugherty (US), Ji Won Kim (US), Gerar Mazarakis (US) and Eva Yang (US)]]></dc:creator>
+		<pubDate>Tue, 06 Oct 2026 05:00:00 +0000</pubDate>
+				<category><![CDATA[Cybersecurity]]></category>
+		<category><![CDATA[AI]]></category>
+		<category><![CDATA[cybersecurity]]></category>
+		<category><![CDATA[cybersecurity audit]]></category>
+		<guid isPermaLink="false">https://www.dataprotectionreport.com/?p=6897</guid>
+
+					<description><![CDATA[
+			<p class="wp-block-paragraph">Happy October and Cyber Awareness Month! Ghosts and ghouls of Halloween are not the only danger lurking around the corner. Beware of increasingly sophisticated cyber threats. It is time to ward your surroundings with appropriate <a href="https://www.nortonrosefulbright.com/en-us/services/172fd60c/cybersecurity-and-data-privacy">cybersecurity</a> measures and candy.</p>
+<p class="wp-block-paragraph">As the constant alarms of data breaches hitting the news and mailboxes, it is easy to become numb to the importance of cybersecurity. But resist that urge. Recognizing that cybersecurity is not just a technical challenge but also a strategic imperative touching every corner of an organization is key, and that makes coordinated legal, technical, and operational responses essential.</p>
+<p class="wp-block-paragraph">Witnessed this year, <a href="https://www.nortonrosefulbright.com/en-us/services/71588072/artificial-intelligence">AI</a> is reshaping the cybersecurity landscape, introducing new risks and opportunities from enhanced threat detection to novel attack vectors. Significantly, AI-enabled offensive capabilities have been accelerating faste [...]]]></description>
+										
+					
+		
+		
+			</item>
+<item>
+		<title>NYDFS levies $250,000 fine on licensee for inadequate cyber risk assessment</title>
+		<link>https://www.dataprotectionreport.com/2026/08/nydfs-levies-250000-fine-on-licensee-for-inadequate-cyber-risk-assessment/</link>
+		
+		<dc:creator><![CDATA[Susana Medeiros (US), Bhavna Agnihotri (US) and Susan Ross (US)]]></dc:creator>
+		<pubDate>Tue, 18 Aug 2026 05:00:00 +0000</pubDate>
+				<category><![CDATA[Cybersecurity]]></category>
+		<category><![CDATA[cybersecurity regulation]]></category>
+		<category><![CDATA[NYDFS]]></category>
+		<category><![CDATA[Risk Assessment]]></category>
+		<guid isPermaLink="false">https://www.dataprotectionreport.com/?p=6891</guid>
+
+					<description><![CDATA[
+			<p class="wp-block-paragraph">On August 5, 2026, the New York Department of Financial Services (NYDFS) entered into a <a href="https://www.dfs.ny.gov/industry_guidance/enforcement_actions">consent order</a> with Order Express, Inc., a money transmitter licensed by NYDFS.&nbsp; Although Order Express qualified for a limited exemption under the NYDFS <a href="https://www.dfs.ny.gov/system/files/documents/2026/07/NYCRR-part-500-Cybersecurity-Regulation.pdf">cybersecurity regulation</a>, NYDFS found that the company violated the regulation&rsquo;s applicable requirements in three ways: (1) failure to &ldquo;conduct a risk assessment sufficient to inform the design of its cybersecurity program&rdquo;; (2) as a result of the risk assessment&rsquo;s deficiencies, failure &ldquo;to design a cybersecurity program based on the Company&rsquo;s risk assessment and sufficient to identify and assess risks to NPI&rdquo;; and (3) failure &ldquo;to implement and maintain written cybersecurity policies addressing systems and network security.&rdquo;&nbsp; Order Express agreed to pay $250,000.</p>
+<p class="wp-block-paragraph">Although this consent order pertains to a limited exemption l [...]]]></description>
+										
+					
+		
+		
+			</item>
+
+	</channel>
+</rss>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>recorded-future (trimmed)</title>
+    <item>
+            <title><![CDATA[How to Build a Threat Actor Profile for Your Organization]]></title>
+            <link>https://www.recordedfuture.com/blog/threat-actor-profiling-guide-recorded-future</link>
+            <guid isPermaLink="false">https://www.recordedfuture.com/blog/threat-actor-profiling-guide-recorded-future</guid>
+            <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Learn how to build a threat actor profile for your organization, from data collection to tracking, attribution signals, and operational use cases.]]></description>
+        </item>
+    <item>
+            <title><![CDATA[CTEM is Only as Good as the Intelligence Behind it]]></title>
+            <link>https://www.recordedfuture.com/blog/ctem-threat-intelligence</link>
+            <guid isPermaLink="false">https://www.recordedfuture.com/blog/ctem-threat-intelligence</guid>
+            <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Discover how threat intelligence enhances Continuous Threat Exposure Management (CTEM) by prioritizing real risks and streamlining remediation.]]></description>
+        </item>
+    <item>
+            <title><![CDATA[HashWhisker: A New Windows RAT with 22 Commands]]></title>
+            <link>https://www.recordedfuture.com/research/hashwhisker-windows-rat-analysis</link>
+            <guid isPermaLink="false">https://www.recordedfuture.com/research/hashwhisker-windows-rat-analysis</guid>
+            <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[
+        <h2>Executive Summary</h2>
+        <p>Insikt Group identified a new Windows remote-access implant in an open directory that also held agents for the “Ligolo-mp” tunneling framework. The implant, which Insikt]]></content:encoded>
+        </item>
+  </channel>
+</rss>

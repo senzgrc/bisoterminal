@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+  <channel>
+    <title>securelist (trimmed)</title>
+    <item>
+		<title>Detecting OS vulnerabilities: the problems we faced and how we solved them in Kaspersky VM</title>
+		<link>https://securelist.com/operation-system-vulnerability-management/122477/</link>
+		<pubDate>Thu, 24 Dec 2026 08:00:08 +0000</pubDate>
+							<guid isPermaLink="false">https://securelist.com/?p=122477</guid>
+
+					<description><![CDATA[Here's how we built the logic that lets Kaspersky Vulnerability Management detect Windows and Linux vulnerabilities, and the challenges we ran into.]]></description>
+	</item>
+    <item>
+		<title>The signed checkpoint that told two different stories: the Verus-Ethereum incident</title>
+		<link>https://securelist.com/a-dfir-look-on-the-verus-ethereum-cross-chain-incident/122509/</link>
+		<pubDate>Wed, 23 Dec 2026 10:00:34 +0000</pubDate>
+							<guid isPermaLink="false">https://securelist.com/?p=122509</guid>
+
+					<description><![CDATA[A Kaspersky GERT expert describes the Web3 incident: how valid notary signatures, different parsers, and weak value checks in the Verus-Ethereum bridge led to millions in losses.]]></description>
+	</item>
+    <item>
+		<title>How I taught a fly to detect vishing emails</title>
+		<link>https://securelist.com/fruit-fly-connectome-versus-vishing-emails/122441/</link>
+		<pubDate>Tue, 22 Dec 2026 08:00:17 +0000</pubDate>
+							<guid isPermaLink="false">https://securelist.com/?p=122441</guid>
+
+					<description><![CDATA[A Kaspersky expert has built an algorithm that detects TOAD attacks using the Drosophila connectome. We're testing whether a neural map of a fly's brain can spot vishing.]]></description>
+	</item>
+    <item>
+		<title>A structured approach to SIEM operations: from onboarding log sources to detecting incidents</title>
+		<link>https://securelist.com/structured-approach-to-siem-operations/122372/</link>
+		<pubDate>Mon, 21 Dec 2026 10:00:34 +0000</pubDate>
+							<guid isPermaLink="false">https://securelist.com/?p=122372</guid>
+
+					<description><![CDATA[Kaspersky's hands-on experience deploying and evolving a SIEM: how to choose log sources, set up correlation rules, and keep quality in check. At the end of this post, you'll find an operations checklist.]]></description>
+	</item>
+  </channel>
+</rss>

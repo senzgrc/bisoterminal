@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+  <channel>
+    <title>msrc-blog (trimmed)</title>
+    <item>
+		<title>Behind the prompts: What agentic attackers’ own conversations reveal</title>
+		<link>https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/</link>
+		<pubDate>Wed, 23 Dec 2026 22:22:29 +0000</pubDate>
+		<guid isPermaLink="false">https://www.microsoft.com/en-us/security/blog/?p=151623</guid>
+
+					<description><![CDATA[<p>AI-powered attacks are getting cheaper, but they're not always going according to plan. Recovered conversations between attackers and their AI agents reveal what happens behind the scenes.</p>
+<p>The post ]]></description>
+	</item>
+    <item>
+		<title>Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access</title>
+		<link>https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/</link>
+		<pubDate>Wed, 23 Dec 2026 03:35:12 +0000</pubDate>
+		<guid isPermaLink="false">https://www.microsoft.com/en-us/security/blog/?p=151599</guid>
+
+					<description><![CDATA[<p>Storm-3429 used valid Ivanti-linked app secrets to sign in to Microsoft Entra tenants and search mailboxes. Learn how to investigate, contain, and recover.</p>
+<p>The post ]]></description>
+	</item>
+    <item>
+		<title>Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX</title>
+		<link>https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/</link>
+		<pubDate>Tue, 22 Dec 2026 02:00:00 +0000</pubDate>
+		<guid isPermaLink="false">https://www.microsoft.com/en-us/security/blog/?p=151557</guid>
+
+					<description><![CDATA[<p>Learn how Microsoft Perception and Defender help you counter agentic attacks like ARTEX, from web app pen testing to automated incident remediation.</p>
+<p>The post ]]></description>
+					
+		
+		
+			</item>
+    <item>
+		<title>Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks</title>
+		<link>https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/</link>
+		<pubDate>Mon, 21 Dec 2026 16:48:41 +0000</pubDate>
+		<guid isPermaLink="false">https://www.microsoft.com/en-us/security/blog/?p=151541</guid>
+
+					<description><![CDATA[<p>CyberStrikeAI allows threat actors to execute familiar intrusion techniques with agentic speed and scale. Microsoft examines observed activity and defenses that limit exposure.</p>
+<p>The post ]]></description>
+	</item>
+  </channel>
+</rss>

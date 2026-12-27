@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>Osler, Hoskin &amp; Harcourt LLP</title>
+	<atom:link href="https://www.osler.com/en/feed/" rel="self" type="application/rss+xml" />
+	<link>https://www.osler.com/en/</link>
+	<description>Osler is a leading business law firm practising internationally from offices across Canada and in New York. Our clients include industry and business leaders in all segments of the market and at various stages in the growth of their businesses.</description>
+	<lastBuildDate>Thu, 24 Dec 2026 16:01:59 +0000</lastBuildDate>
+	<language>en-CA</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	<generator>https://wordpress.org/?v=7.1.5</generator>
+
+<image>
+	<url>https://www.osler.com/wp-content/uploads/2024/03/cropped-logo-200x200-1-32x32.jpg</url>
+	<title>Osler, Hoskin &amp; Harcourt LLP</title>
+	<link>https://www.osler.com/en/</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<item>
+		<title>Working remotely from Québec: practical considerations for employers following Marchetta c. Petros 724 inc.</title>
+		<link>https://www.osler.com/en/insights/blogs/employment-and-labour-law-blog/working-remotely-from-quebec-practical-considerations-for-employers-following-marchetta-c-petros-724-inc/</link>
+		
+		<dc:creator><![CDATA[Michelle Bettencourt]]></dc:creator>
+		<pubDate>Thu, 24 Dec 2026 15:51:53 +0000</pubDate>
+				<category><![CDATA[Employment and Labour Law Blog]]></category>
+		<guid isPermaLink="false">https://www.osler.com/?p=133697</guid>
+
+					<description><![CDATA[<p>When does having a remote employee in Québec bring that province’s <em>Act respecting labour standards</em> into effect?</p>
+]]></description>
+										
+					
+		
+		
+			</item>
+<item>
+		<title>One step forward, one step back: Ontario courts split on termination clauses post-Baker</title>
+		<link>https://www.osler.com/en/insights/blogs/employment-and-labour-law-blog/one-step-forward-one-step-back-ontario-courts-split-on-termination-clauses-post-baker/</link>
+		
+		<dc:creator><![CDATA[rhorta]]></dc:creator>
+		<pubDate>Tue, 08 Dec 2026 21:07:43 +0000</pubDate>
+				<category><![CDATA[Employment and Labour Law Blog]]></category>
+		<guid isPermaLink="false">https://www.osler.com/?p=132703</guid>
+
+					<description><![CDATA[<p>The Ontario Court of Appeal released its combined decision in the appeals from Baker v. Van Dolder’s Home Team Inc. and Li v. Wayfair Canada ULC in August 2026, sending a ripple of relief for employers in Ontario (albeit seemingly temporarily). The reasoning in the Baker Appeal has since been positively applied in the context of a federally regulated employer in Henshell v. BFN Ojibways released in October 2026. However, in a surprising turn of events, recently in its decision in Virtue v. Dr. Rong Meng Dentistry, the Ontario Superior Court of Justice moved away from the appellate court’s decision in the Baker Appeal and instead applied the trial court’s ruling in Baker finding the termination clause in question to be unenforceable under the Ontario Employment Standards Act, 2000.</p>
+]]></description>
+										
+					
+		
+		
+			</item>
+<item>
+		<title>Duty-to-consult framework still governs: Federal Court of Appeal rules UNDA does not immediately implement UNDRIP</title>
+		<link>https://www.osler.com/en/insights/blogs/indigenous/duty-to-consult-framework-governs-unda-implement-undrip/</link>
+		
+		<dc:creator><![CDATA[hweening]]></dc:creator>
+		<pubDate>Thu, 12 Nov 2026 16:32:00 +0000</pubDate>
+				<category><![CDATA[Indigenous Law Blog]]></category>
+		<guid isPermaLink="false">https://www.osler.com/?p=130784</guid>
+
+					<description><![CDATA[<p>Last month, the Federal Court of Appeal ruled that the <em>United Nations Declaration on the Rights of Indigenous Peoples Act</em> does not implement UNDRIP articles directly, but provides a framework for their implementation in Canadian law. Osler’s Richard King, Lindsay Burgess, Shelby Wilson and Sarrah Lal examine the decision’s impact on the government’s duty to consult and implications for project proponents.</p>
+]]></description>
+										
+					
+		
+		
+			</item>
+<item>
+		<title>Privacy class actions: the professional information exception under scrutiny in Québec</title>
+		<link>https://www.osler.com/en/insights/blogs/classactions/privacy-class-actions-the-professional-information-exception-under-scrutiny-in-quebec/</link>
+		
+		<dc:creator><![CDATA[Michelle Bettencourt]]></dc:creator>
+		<pubDate>Fri, 25 Sep 2026 14:53:19 +0000</pubDate>
+				<category><![CDATA[Canadian Class Action Defence Blog]]></category>
+		<guid isPermaLink="false">https://www.osler.com/?p=127397</guid>
+
+					<description><![CDATA[<p>In its class action authorization decision in <em>Badji v. Zenleads inc.</em>, 2026 QCCS 5, the Superior Court of Québec explores the interplay between privacy legislation and the information made available on a business intelligence platform, including the distinction between protected personal information and information falling within the “professional information” exception.</p>
+]]></description>
+										
+					
+		
+		
+			</item>
+
+	</channel>
+</rss>

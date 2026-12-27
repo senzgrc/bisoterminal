@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0" xml:base="https://www.ftc.gov/">
+  <channel>
+    <title>Press Release Feed</title>
+    <link>https://www.ftc.gov/</link>
+    <description/>
+    <language>en</language>
+    <atom:link href="https://www.ftc.gov/feeds/press-release.xml" rel="self" type="application/rss+xml"/>
+
+    <item>
+  <title>Federal Trade Commission Approves Order Preserving Competition in Market for Wound Care Products</title>
+  <link>https://www.ftc.gov/news-events/news/press-releases/2026/12/federal-trade-commission-approves-order-preserving-competition-market-wound-care-products</link>
+  <description>FTC alleged MiMedx’s acquisition of Sanara could reduce availability of surgical hydrolyzed collagen products
+&lt;p&gt;The Federal Trade Commission has approved a proposed order requiring MiMedx Group Inc. to relinquish exclusive distribution rights for a specialized surgical wound care product before it can acquire Sanara MedTech Inc., which makes a competing surgical wound care product.&lt;/p&gt;&lt;a href="https://www.ftc.gov/news-events/news/press-releases/2026/12/federal-trade-commission-approves-order-preserving-competition-market-wound-care-products"&gt;View Press Release&lt;/a&gt;
+</description>
+  <pubDate>Tue, 22 Dec 2026 07:00:00 -0500</pubDate>
+    <dc:creator>jhenderson2</dc:creator>
+    <guid isPermaLink="false">340516</guid>
+    </item>
+<item>
+  <title>FTC Warns Four Companies About Compliance with Children’s Privacy Law</title>
+  <link>https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-warns-four-companies-about-compliance-childrens-privacy-law</link>
+  <description>Collection and use of persistent identifiers may violate the FTC’s COPPA Rule
+&lt;p&gt;The Federal Trade Commission &lt;a href="https://www.ftc.gov/system/files/ftc_gov/pdf/coppa-notice-deficiencies-warning-letter-template.pdf"&gt;sent letters&lt;/a&gt; to four operators of apps and websites that may be child directed warning them that their data collection and use practices may violate the Children’s Online Privacy Protection Rule.&lt;/p&gt;&lt;a href="https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-warns-four-companies-about-compliance-childrens-privacy-law"&gt;View Press Release&lt;/a&gt;
+</description>
+  <pubDate>Tue, 22 Dec 2026 07:00:00 -0500</pubDate>
+    <dc:creator>ndrayton</dc:creator>
+    <guid isPermaLink="false">340482</guid>
+    </item>
+<item>
+  <title>FTC, States Sue Roblox for Putting Children at Risk of Online Sexual Predation, Deceiving Users about Safety and Control Features and Violating Children’s Privacy</title>
+  <link>https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-sue-roblox-putting-children-risk-online-sexual-predation-deceiving-users-about-safety</link>
+  <description>FTC, Pennsylvania and Utah allege Roblox violated federal and state laws that protect children’s safety and privacy
+&lt;p&gt;The Federal Trade Commission, along with Pennsylvania and Utah, sued the popular gaming service Roblox and its CEO for failing to protect children and teens from predators on the service, deceiving parents and users about Roblox’s safety protections—including parents’ ability to block children from connecting with adults and sexual predators—and violating the &lt;a&gt;&lt;a href="https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-sue-roblox-putting-children-risk-online-sexual-predation-deceiving-users-about-safety"&gt;View Press Release&lt;/a&gt;
+&lt;/a&gt;&lt;/p&gt;</description>
+  <pubDate>Tue, 22 Dec 2026 07:00:00 -0500</pubDate>
+    <dc:creator>ndrayton</dc:creator>
+    <guid isPermaLink="false">340499</guid>
+    </item>
+<item>
+  <title>FTC Will Require Google to Pay Record $1 Billion to Settle Charges it Violated Children’s Privacy Law by Turning its Gemini Service on by Default for Children</title>
+  <link>https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law</link>
+  <description>Order blocks Google from requiring children to interact with a Gemini-powered chatbot to access Google Search
+&lt;p&gt;Google will pay a record $1 billion to settle Federal Trade Commission charges that the company turned its super intelligence-powered Gemini chatbot and search services on by default without clearly notifying or obtaining the parents’ consent—despite promises that parents could control their children’s access.&amp;nbsp;&lt;/p&gt;&lt;a href="https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law"&gt;View Press Release&lt;/a&gt;
+</description>
+  <pubDate>Wed, 16 Dec 2026 07:00:00 -0500</pubDate>
+    <dc:creator>ndrayton</dc:creator>
+    <guid isPermaLink="false">340222</guid>
+    </item>
+
+
+  </channel>
+</rss>

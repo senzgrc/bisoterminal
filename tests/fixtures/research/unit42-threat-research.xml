@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	xmlns:dcterms="http://purl.org/dc/terms/"
+>
+  <channel>
+    <title>unit42-threat-research (trimmed)</title>
+    <item>
+		<title>The Com’s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral Movement</title>
+		<link>https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement/</link>
+		<pubDate>Fri, 18 Dec 2026 15:00:21 +0000</pubDate>
+		<guid isPermaLink="false">https://unit42.paloaltonetworks.com/?p=191523</guid>
+
+					<description><![CDATA[<p>Explore how Com-affiliated attackers hijack enterprise identities for cloud lateral movement and extortion, and learn how defenders detect them.</p>
+<p>The post ]]></description>
+		
+		
+		
+		<readTime>14</readTime>
+		<featuredImage>https://unit42.paloaltonetworks.com/wp-content/uploads/2026/12/12_Cloud_cybersecurity_research_Overview_1920x900-4-300x300.jpg</featuredImage>
+		<dcterms:extent>14</dcterms:extent>
+			</item>
+    <item>
+		<title>Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2</title>
+		<link>https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/</link>
+		<pubDate>Tue, 15 Dec 2026 15:00:08 +0000</pubDate>
+		<guid isPermaLink="false">https://unit42.paloaltonetworks.com/?p=191375</guid>
+
+					<description><![CDATA[<p>Our analysis of 16 malicious Open VSX Solidity extensions using Ethereum smart contracts for C2 and JPEG-embedded Trojans loaded directly into memory.</p>
+<p>The post ]]></description>
+		
+		
+		
+		<readTime>11</readTime>
+		<featuredImage>https://unit42.paloaltonetworks.com/wp-content/uploads/2026/12/07_Malware_Category_1920x900-5-300x300.jpg</featuredImage>
+		<dcterms:extent>11</dcterms:extent>
+			</item>
+    <item>
+		<title>The Risk of Consumer-to-Corporate Re-Sent Emails</title>
+		<link>https://unit42.paloaltonetworks.com/resent-email-phishing-bypass/</link>
+		<pubDate>Thu, 03 Dec 2026 23:00:13 +0000</pubDate>
+		<guid isPermaLink="false">https://unit42.paloaltonetworks.com/?p=190876</guid>
+
+					<description><![CDATA[<p>Automated rules re-sending personal email to corporate inboxes can allow phishing messages to bypass secure email gateways.</p>
+<p>The post ]]></description>
+		
+		
+		
+		<readTime>10</readTime>
+		<featuredImage>https://unit42.paloaltonetworks.com/wp-content/uploads/2026/12/07_email_compromise_Category_1920x900-300x300.jpg</featuredImage>
+		<dcterms:extent>10</dcterms:extent>
+			</item>
+    <item>
+		<title>Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems</title>
+		<link>https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/</link>
+		<pubDate>Wed, 02 Dec 2026 15:00:42 +0000</pubDate>
+		<guid isPermaLink="false">https://unit42.paloaltonetworks.com/?p=190752</guid>
+
+					<description><![CDATA[<p>We analyze Neural Override, an AI-powered Windows RAT using Telegram for communication to run ransomware, DDoS, credential theft and SCADA commands.</p>
+<p>The post ]]></description>
+		
+		
+		
+		<readTime>10</readTime>
+		<featuredImage>https://unit42.paloaltonetworks.com/wp-content/uploads/2026/12/AdobeStock_799983387-1-1-300x300.jpg</featuredImage>
+		<dcterms:extent>10</dcterms:extent>
+			</item>
+  </channel>
+</rss>

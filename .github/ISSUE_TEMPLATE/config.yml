@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Report a security flaw
+    url: https://github.com/senzgrc/bisoterminal/security/advisories/new
+    about: Please report flaws privately, not in an issue.
+  - name: Documentation
+    url: https://bisoterminal.pages.dev/docs/
+    about: How it works and how to run it.

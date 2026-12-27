@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>European Insurance and Occupational Pensions Authority | Document Library</title>
+    <link>https://www.eiopa.europa.eu/document-library_en</link>
+    <atom:link href="https://www.eiopa.europa.eu/node/4770/rss_en" rel="self" type="application/rss+xml"/>
+    <description>European Insurance and Occupational Pensions Authority | Document Library</description>
+    <language>en</language>
+    <copyright>© European Union, 1995-2026</copyright>
+          <image>
+        <url>https://www.eiopa.europa.eu/themes/contrib/oe_theme/dist/eu/images/logo/standard-version/positive/logo-eu--en.svg</url>
+        <title>European Union logo</title>
+        <link>https://www.eiopa.europa.eu/document-library_en</link>
+      </image>
+        
+    <item>
+  <title>Single Programming Document 2027-2029</title>
+  <atom:id>https://www.eiopa.europa.eu/node/7466</atom:id>
+  <link>https://www.eiopa.europa.eu/publications/single-programming-document-2027-2029_en</link>
+  <guid>https://www.eiopa.europa.eu/publications/single-programming-document-2027-2029_en</guid>
+  <description>&lt;p&gt;Including Annual Work Programme 2027&lt;/p&gt;
+</description>
+  <pubDate>Mon, 14 Dec 2026 16:16:42 +0100</pubDate>
+<category domain="http://publications.europa.eu/resource/authority/corporate-body">European Insurance and Occupational Pensions Authority</category>
+<category domain="Type (of content document)">Corporate documents</category>
+<category domain="Type (of content document)">Annual work programme</category>
+<category domain="http://publications.europa.eu/resource/authority/resource-type">General publications</category>
+<category domain="http://data.europa.eu/uxp/det">insurance</category>
+
+</item>
+<item>
+  <title>Summary of the Recommendation to the Registrar of Institutions of Occupational Retirement Provisions (RIORPS) in Cyprus</title>
+  <atom:id>https://www.eiopa.europa.eu/node/7630</atom:id>
+  <link>https://www.eiopa.europa.eu/publications/summary-recommendation-registrar-institutions-occupational-retirement-provisions-riorps-cyprus_en</link>
+  <guid>https://www.eiopa.europa.eu/publications/summary-recommendation-registrar-institutions-occupational-retirement-provisions-riorps-cyprus_en</guid>
+  <description>&lt;p&gt;Recommendation to the Registrar of Institutions of Occupational Retirement Provisions (RIORPS) in Cyprus&lt;/p&gt;
+</description>
+  <pubDate>Mon, 14 Dec 2026 12:21:07 +0100</pubDate>
+<category domain="http://publications.europa.eu/resource/authority/corporate-body">European Insurance and Occupational Pensions Authority</category>
+<category domain="Type (of content document)">Recommendation</category>
+<category domain="Type (of content document)">Recommendation</category>
+<category domain="Related body">EIOPA</category>
+<category domain="Topics">Supervision</category>
+<category domain="Topics">IORP</category>
+<category domain="http://publications.europa.eu/resource/authority/resource-type">General publications</category>
+<category domain="http://data.europa.eu/uxp/det">pension scheme</category>
+<category domain="http://data.europa.eu/uxp/det">financial supervision</category>
+
+</item>
+<item>
+  <title>Revised Guidelines on basis risk - Solvency II review</title>
+  <atom:id>https://www.eiopa.europa.eu/node/7583</atom:id>
+  <link>https://www.eiopa.europa.eu/publications/revised-guidelines-basis-risk-solvency-ii-review_en</link>
+  <guid>https://www.eiopa.europa.eu/publications/revised-guidelines-basis-risk-solvency-ii-review_en</guid>
+  <description>&lt;p&gt;The Guidelines relate to Article 104 and 105 of Directive 2009/138/EC (Solvency II).&lt;/p&gt;
+</description>
+  <pubDate>Fri, 11 Dec 2026 12:21:46 +0100</pubDate>
+<category domain="http://publications.europa.eu/resource/authority/corporate-body">European Insurance and Occupational Pensions Authority</category>
+<category domain="Type (of content document)">Guidelines</category>
+<category domain="Topics">Solvency II</category>
+<category domain="http://publications.europa.eu/resource/authority/resource-type">General guidelines</category>
+<category domain="http://data.europa.eu/uxp/det">insurance</category>
+
+</item>
+
+
+  </channel>
+</rss>

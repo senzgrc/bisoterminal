@@ -1,0 +1,596 @@
+
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'views_view_rss' -->
+<!-- BEGIN OUTPUT from 'core/modules/views/templates/views-view-rss.html.twig' -->
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xml:base="https://www.osfi-bsif.gc.ca/en" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>Office of the Superintendent of Financial Institutions</title>
+    <link>https://www.osfi-bsif.gc.ca/en</link>
+    <description></description>
+    <language>en</language>
+    
+    
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'views_view_row_rss' -->
+<!-- BEGIN OUTPUT from 'core/modules/views/templates/views-view-row-rss.html.twig' -->
+<item>
+  <title>OSFI maintains Domestic Stability Buffer at 3.0%</title>
+  <link>https://www.osfi-bsif.gc.ca/en/osfi-maintains-domestic-stability-buffer-30</link>
+  <description>
+
+&lt;!-- THEME DEBUG --&gt;
+&lt;!-- THEME HOOK: &#039;field&#039; --&gt;
+&lt;!-- FILE NAME SUGGESTIONS:
+   ▪️ field--node--title--recently-posted.html.twig
+   ✅ field--node--title.html.twig
+   ▪️ field--node--recently-posted.html.twig
+   ▪️ field--title.html.twig
+   ▪️ field--string.html.twig
+   ▪️ field.html.twig
+--&gt;
+&lt;!-- BEGIN OUTPUT from &#039;core/modules/node/templates/field--node--title.html.twig&#039; --&gt;
+
+&lt;span&gt;OSFI maintains Domestic Stability Buffer at 3.0%&lt;/span&gt;
+
+&lt;!-- END OUTPUT from &#039;core/modules/node/templates/field--node--title.html.twig&#039; --&gt;
+
+
+
+&lt;!-- THEME DEBUG --&gt;
+&lt;!-- THEME HOOK: &#039;field&#039; --&gt;
+&lt;!-- FILE NAME SUGGESTIONS:
+   ▪️ field--node--uid--recently-posted.html.twig
+   ✅ field--node--uid.html.twig
+   ▪️ field--node--recently-posted.html.twig
+   ▪️ field--uid.html.twig
+   ▪️ field--entity-reference.html.twig
+   ▪️ field.html.twig
+--&gt;
+&lt;!-- BEGIN OUTPUT from &#039;core/modules/node/templates/field--node--uid.html.twig&#039; --&gt;
+
+&lt;span&gt;
+
+&lt;!-- THEME DEBUG --&gt;
+&lt;!-- THEME HOOK: &#039;username&#039; --&gt;
+&lt;!-- BEGIN OUTPUT from &#039;core/modules/user/templates/username.html.twig&#039; --&gt;
+&lt;span&gt;author@example.invalid&lt;/span&gt;
+&lt;!-- END OUTPUT from &#039;core/modules/user/templates/username.html.twig&#039; --&gt;
+
+&lt;/span&gt;
+
+&lt;!-- END OUTPUT from &#039;core/modules/node/templates/field--node--uid.html.twig&#039; --&gt;
+
+
+
+&lt;!-- THEME DEBUG --&gt;
+&lt;!-- THEME HOOK: &#039;field&#039; --&gt;
+&lt;!-- FILE NAME SUGGESTIONS:
+   ▪️ field--node--created--recently-posted.html.twig
+   ✅ field--node--created.html.twig
+   ▪️ field--node--recently-posted.html.twig
+   ▪️ field--created.html.twig
+   ▪️ field.html.twig
+--&gt;
+&lt;!-- BEGIN OUTPUT from &#039;core/modules/node/templates/field--node--created.html.twig&#039; --&gt;
+
+&lt;span&gt;
+
+&lt;!-- THEME DEBUG --&gt;
+&lt;!-- THEME HOOK: &#039;time&#039; --&gt;
+&lt;!-- BEGIN OUTPUT from &#039;core/modules/system/templates/time.html.twig&#039; --&gt;
+&lt;time datetime=&quot;2026-12-17T08:00:18-05:00&quot; title=&quot;Thursday, December 17, 2026 - 08:00&quot;&gt;Thu, 12/17/2026 - 08:00&lt;/time&gt;
+
+&lt;!-- END OUTPUT from &#039;core/modules/system/templates/time.html.twig&#039; --&gt;
+
+&lt;/span&gt;
+
+&lt;!-- END OUTPUT from &#039;core/modules/node/templates/field--node--created.html.twig&#039; --&gt;
+
+
+
+&lt;!-- THEME DEBUG --&gt;
+&lt;!-- THEME HOOK: &#039;field&#039; --&gt;
+&lt;!-- FILE NAME SUGGESTIONS:
+   ▪️ field--node--field-date--recently-posted.html.twig
+   ▪️ field--node--field-date.html.twig
+   ▪️ field--node--recently-posted.html.twig
+   ▪️ field--field-date.html.twig
+   ▪️ field--datetime.html.twig
+   ✅ field.html.twig
+--&gt;
+&lt;!-- BEGIN OUTPUT from &#039;themes/contrib/wxt_bootstrap/templates/field/field.html.twig&#039; --&gt;
+
+  &lt;div class=&quot;field field--name-field-date field--type-datetime field--label-inline&quot;&gt;
+    &lt;div class=&quot;field--label&quot;&gt;Date&lt;/div&gt;
+              &lt;div class=&quot;field--item&quot;&gt;
+
+&lt;!-- THEME DEBUG --&gt;
+&lt;!-- THEME HOOK: &#039;time&#039; --&gt;
+&lt;!-- BEGIN OUTPUT from &#039;core/modules/system/templates/time.html.twig&#039; --&gt;
+&lt;time datetime=&quot;2026-12-17T12:00:00Z&quot;&gt;December 17, 2026&lt;/time&gt;
+
+&lt;!-- END OUTPUT from &#039;core/modules/system/templates/time.html.twig&#039; --&gt;
+
+&lt;/div&gt;
+          &lt;/div&gt;
+
+&lt;!-- END OUTPUT from &#039;themes/contrib/wxt_bootstrap/templates/field/field.html.twig&#039; --&gt;
+
+
+
+&lt;!-- THEME DEBUG --&gt;
+&lt;!-- THEME HOOK: &#039;links__node&#039; --&gt;
+&lt;!-- FILE NAME SUGGESTIONS:
+   ▪️ links--node.html.twig
+   ▪️ links--node.html.twig
+   ✅ links.html.twig
+--&gt;
+&lt;!-- BEGIN OUTPUT from &#039;themes/contrib/wxt_bootstrap/templates/system/links.html.twig&#039; --&gt;
+
+&lt;!-- END OUTPUT from &#039;themes/contrib/wxt_bootstrap/templates/system/links.html.twig&#039; --&gt;
+
+
+
+&lt;!-- THEME DEBUG --&gt;
+&lt;!-- THEME HOOK: &#039;field&#039; --&gt;
+&lt;!-- FILE NAME SUGGESTIONS:
+   ▪️ field--node--field-link--recently-posted.html.twig
+   ▪️ field--node--field-link.html.twig
+   ▪️ field--node--recently-posted.html.twig
+   ▪️ field--field-link.html.twig
+   ▪️ field--link.html.twig
+   ✅ field.html.twig
+--&gt;
+&lt;!-- BEGIN OUTPUT from &#039;themes/contrib/wxt_bootstrap/templates/field/field.html.twig&#039; --&gt;
+
+  &lt;div class=&quot;field field--name-field-link field--type-link field--label-above&quot;&gt;
+    &lt;div class=&quot;field--label&quot;&gt;Link&lt;/div&gt;
+              &lt;div class=&quot;field--item&quot;&gt;&lt;a href=&quot;/en/news/osfi-maintains-domestic-stability-buffer-30&quot;&gt;/en/news/osfi-maintains-domestic-stability-buffer-30&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+&lt;!-- END OUTPUT from &#039;themes/contrib/wxt_bootstrap/templates/field/field.html.twig&#039; --&gt;
+
+</description>
+  <pubDate>Thu, 17 Dec 2026 13:00:18 +0000</pubDate>
+    <dc:creator>author@example.invalid</dc:creator>
+    <guid isPermaLink="false">3686 at https://www.osfi-bsif.gc.ca</guid>
+    </item>
+<item>
+  <title>Accessibility Plan Progress Report 2026</title>
+  <link>https://www.osfi-bsif.gc.ca/en/accessibility-plan-progress-report-2026</link>
+  <description>
+
+&lt;!-- THEME DEBUG --&gt;
+&lt;!-- THEME HOOK: &#039;field&#039; --&gt;
+&lt;!-- FILE NAME SUGGESTIONS:
+   ▪️ field--node--title--recently-posted.html.twig
+   ✅ field--node--title.html.twig
+   ▪️ field--node--recently-posted.html.twig
+   ▪️ field--title.html.twig
+   ▪️ field--string.html.twig
+   ▪️ field.html.twig
+--&gt;
+&lt;!-- BEGIN OUTPUT from &#039;core/modules/node/templates/field--node--title.html.twig&#039; --&gt;
+
+&lt;span&gt;Accessibility Plan Progress Report 2026&lt;/span&gt;
+
+&lt;!-- END OUTPUT from &#039;core/modules/node/templates/field--node--title.html.twig&#039; --&gt;
+
+
+
+&lt;!-- THEME DEBUG --&gt;
+&lt;!-- THEME HOOK: &#039;field&#039; --&gt;
+&lt;!-- FILE NAME SUGGESTIONS:
+   ▪️ field--node--uid--recently-posted.html.twig
+   ✅ field--node--uid.html.twig
+   ▪️ field--node--recently-posted.html.twig
+   ▪️ field--uid.html.twig
+   ▪️ field--entity-reference.html.twig
+   ▪️ field.html.twig
+--&gt;
+&lt;!-- BEGIN OUTPUT from &#039;core/modules/node/templates/field--node--uid.html.twig&#039; --&gt;
+
+&lt;span&gt;
+
+&lt;!-- THEME DEBUG --&gt;
+&lt;!-- THEME HOOK: &#039;username&#039; --&gt;
+&lt;!-- BEGIN OUTPUT from &#039;core/modules/user/templates/username.html.twig&#039; --&gt;
+&lt;span&gt;author@example.invalid&lt;/span&gt;
+&lt;!-- END OUTPUT from &#039;core/modules/user/templates/username.html.twig&#039; --&gt;
+
+&lt;/span&gt;
+
+&lt;!-- END OUTPUT from &#039;core/modules/node/templates/field--node--uid.html.twig&#039; --&gt;
+
+
+
+&lt;!-- THEME DEBUG --&gt;
+&lt;!-- THEME HOOK: &#039;field&#039; --&gt;
+&lt;!-- FILE NAME SUGGESTIONS:
+   ▪️ field--node--created--recently-posted.html.twig
+   ✅ field--node--created.html.twig
+   ▪️ field--node--recently-posted.html.twig
+   ▪️ field--created.html.twig
+   ▪️ field.html.twig
+--&gt;
+&lt;!-- BEGIN OUTPUT from &#039;core/modules/node/templates/field--node--created.html.twig&#039; --&gt;
+
+&lt;span&gt;
+
+&lt;!-- THEME DEBUG --&gt;
+&lt;!-- THEME HOOK: &#039;time&#039; --&gt;
+&lt;!-- BEGIN OUTPUT from &#039;core/modules/system/templates/time.html.twig&#039; --&gt;
+&lt;time datetime=&quot;2026-12-14T09:06:53-05:00&quot; title=&quot;Monday, December 14, 2026 - 09:06&quot;&gt;Mon, 12/14/2026 - 09:06&lt;/time&gt;
+
+&lt;!-- END OUTPUT from &#039;core/modules/system/templates/time.html.twig&#039; --&gt;
+
+&lt;/span&gt;
+
+&lt;!-- END OUTPUT from &#039;core/modules/node/templates/field--node--created.html.twig&#039; --&gt;
+
+
+
+&lt;!-- THEME DEBUG --&gt;
+&lt;!-- THEME HOOK: &#039;field&#039; --&gt;
+&lt;!-- FILE NAME SUGGESTIONS:
+   ▪️ field--node--field-date--recently-posted.html.twig
+   ▪️ field--node--field-date.html.twig
+   ▪️ field--node--recently-posted.html.twig
+   ▪️ field--field-date.html.twig
+   ▪️ field--datetime.html.twig
+   ✅ field.html.twig
+--&gt;
+&lt;!-- BEGIN OUTPUT from &#039;themes/contrib/wxt_bootstrap/templates/field/field.html.twig&#039; --&gt;
+
+  &lt;div class=&quot;field field--name-field-date field--type-datetime field--label-inline&quot;&gt;
+    &lt;div class=&quot;field--label&quot;&gt;Date&lt;/div&gt;
+              &lt;div class=&quot;field--item&quot;&gt;
+
+&lt;!-- THEME DEBUG --&gt;
+&lt;!-- THEME HOOK: &#039;time&#039; --&gt;
+&lt;!-- BEGIN OUTPUT from &#039;core/modules/system/templates/time.html.twig&#039; --&gt;
+&lt;time datetime=&quot;2026-12-16T12:00:00Z&quot;&gt;December 16, 2026&lt;/time&gt;
+
+&lt;!-- END OUTPUT from &#039;core/modules/system/templates/time.html.twig&#039; --&gt;
+
+&lt;/div&gt;
+          &lt;/div&gt;
+
+&lt;!-- END OUTPUT from &#039;themes/contrib/wxt_bootstrap/templates/field/field.html.twig&#039; --&gt;
+
+
+
+&lt;!-- THEME DEBUG --&gt;
+&lt;!-- THEME HOOK: &#039;links__node&#039; --&gt;
+&lt;!-- FILE NAME SUGGESTIONS:
+   ▪️ links--node.html.twig
+   ▪️ links--node.html.twig
+   ✅ links.html.twig
+--&gt;
+&lt;!-- BEGIN OUTPUT from &#039;themes/contrib/wxt_bootstrap/templates/system/links.html.twig&#039; --&gt;
+
+&lt;!-- END OUTPUT from &#039;themes/contrib/wxt_bootstrap/templates/system/links.html.twig&#039; --&gt;
+
+
+
+&lt;!-- THEME DEBUG --&gt;
+&lt;!-- THEME HOOK: &#039;field&#039; --&gt;
+&lt;!-- FILE NAME SUGGESTIONS:
+   ▪️ field--node--field-link--recently-posted.html.twig
+   ▪️ field--node--field-link.html.twig
+   ▪️ field--node--recently-posted.html.twig
+   ▪️ field--field-link.html.twig
+   ▪️ field--link.html.twig
+   ✅ field.html.twig
+--&gt;
+&lt;!-- BEGIN OUTPUT from &#039;themes/contrib/wxt_bootstrap/templates/field/field.html.twig&#039; --&gt;
+
+  &lt;div class=&quot;field field--name-field-link field--type-link field--label-above&quot;&gt;
+    &lt;div class=&quot;field--label&quot;&gt;Link&lt;/div&gt;
+              &lt;div class=&quot;field--item&quot;&gt;&lt;a href=&quot;/en/about-osfi/reports-publications/office-superintendent-financial-institutions-accessibility-plan-progress-report-2026&quot;&gt;/en/about-osfi/reports-publications/office-superintendent-financial-institution…&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+&lt;!-- END OUTPUT from &#039;themes/contrib/wxt_bootstrap/templates/field/field.html.twig&#039; --&gt;
+
+</description>
+  <pubDate>Mon, 14 Dec 2026 14:06:53 +0000</pubDate>
+    <dc:creator>author@example.invalid</dc:creator>
+    <guid isPermaLink="false">3681 at https://www.osfi-bsif.gc.ca</guid>
+    </item>
+<item>
+  <title>OSFI expects institutions to accelerate post-quantum cryptography (PQC) migration</title>
+  <link>https://www.osfi-bsif.gc.ca/en/osfi-expects-institutions-accelerate-post-quantum-cryptography-pqc-migration</link>
+  <description>
+
+&lt;!-- THEME DEBUG --&gt;
+&lt;!-- THEME HOOK: &#039;field&#039; --&gt;
+&lt;!-- FILE NAME SUGGESTIONS:
+   ▪️ field--node--title--recently-posted.html.twig
+   ✅ field--node--title.html.twig
+   ▪️ field--node--recently-posted.html.twig
+   ▪️ field--title.html.twig
+   ▪️ field--string.html.twig
+   ▪️ field.html.twig
+--&gt;
+&lt;!-- BEGIN OUTPUT from &#039;core/modules/node/templates/field--node--title.html.twig&#039; --&gt;
+
+&lt;span&gt;OSFI expects institutions to accelerate post-quantum cryptography (PQC) migration&lt;/span&gt;
+
+&lt;!-- END OUTPUT from &#039;core/modules/node/templates/field--node--title.html.twig&#039; --&gt;
+
+
+
+&lt;!-- THEME DEBUG --&gt;
+&lt;!-- THEME HOOK: &#039;field&#039; --&gt;
+&lt;!-- FILE NAME SUGGESTIONS:
+   ▪️ field--node--uid--recently-posted.html.twig
+   ✅ field--node--uid.html.twig
+   ▪️ field--node--recently-posted.html.twig
+   ▪️ field--uid.html.twig
+   ▪️ field--entity-reference.html.twig
+   ▪️ field.html.twig
+--&gt;
+&lt;!-- BEGIN OUTPUT from &#039;core/modules/node/templates/field--node--uid.html.twig&#039; --&gt;
+
+&lt;span&gt;
+
+&lt;!-- THEME DEBUG --&gt;
+&lt;!-- THEME HOOK: &#039;username&#039; --&gt;
+&lt;!-- BEGIN OUTPUT from &#039;core/modules/user/templates/username.html.twig&#039; --&gt;
+&lt;span&gt;author@example.invalid&lt;/span&gt;
+&lt;!-- END OUTPUT from &#039;core/modules/user/templates/username.html.twig&#039; --&gt;
+
+&lt;/span&gt;
+
+&lt;!-- END OUTPUT from &#039;core/modules/node/templates/field--node--uid.html.twig&#039; --&gt;
+
+
+
+&lt;!-- THEME DEBUG --&gt;
+&lt;!-- THEME HOOK: &#039;field&#039; --&gt;
+&lt;!-- FILE NAME SUGGESTIONS:
+   ▪️ field--node--created--recently-posted.html.twig
+   ✅ field--node--created.html.twig
+   ▪️ field--node--recently-posted.html.twig
+   ▪️ field--created.html.twig
+   ▪️ field.html.twig
+--&gt;
+&lt;!-- BEGIN OUTPUT from &#039;core/modules/node/templates/field--node--created.html.twig&#039; --&gt;
+
+&lt;span&gt;
+
+&lt;!-- THEME DEBUG --&gt;
+&lt;!-- THEME HOOK: &#039;time&#039; --&gt;
+&lt;!-- BEGIN OUTPUT from &#039;core/modules/system/templates/time.html.twig&#039; --&gt;
+&lt;time datetime=&quot;2026-12-10T09:40:07-05:00&quot; title=&quot;Thursday, December 10, 2026 - 09:40&quot;&gt;Thu, 12/10/2026 - 09:40&lt;/time&gt;
+
+&lt;!-- END OUTPUT from &#039;core/modules/system/templates/time.html.twig&#039; --&gt;
+
+&lt;/span&gt;
+
+&lt;!-- END OUTPUT from &#039;core/modules/node/templates/field--node--created.html.twig&#039; --&gt;
+
+
+
+&lt;!-- THEME DEBUG --&gt;
+&lt;!-- THEME HOOK: &#039;field&#039; --&gt;
+&lt;!-- FILE NAME SUGGESTIONS:
+   ▪️ field--node--field-date--recently-posted.html.twig
+   ▪️ field--node--field-date.html.twig
+   ▪️ field--node--recently-posted.html.twig
+   ▪️ field--field-date.html.twig
+   ▪️ field--datetime.html.twig
+   ✅ field.html.twig
+--&gt;
+&lt;!-- BEGIN OUTPUT from &#039;themes/contrib/wxt_bootstrap/templates/field/field.html.twig&#039; --&gt;
+
+  &lt;div class=&quot;field field--name-field-date field--type-datetime field--label-inline&quot;&gt;
+    &lt;div class=&quot;field--label&quot;&gt;Date&lt;/div&gt;
+              &lt;div class=&quot;field--item&quot;&gt;
+
+&lt;!-- THEME DEBUG --&gt;
+&lt;!-- THEME HOOK: &#039;time&#039; --&gt;
+&lt;!-- BEGIN OUTPUT from &#039;core/modules/system/templates/time.html.twig&#039; --&gt;
+&lt;time datetime=&quot;2026-12-11T12:00:00Z&quot;&gt;December 11, 2026&lt;/time&gt;
+
+&lt;!-- END OUTPUT from &#039;core/modules/system/templates/time.html.twig&#039; --&gt;
+
+&lt;/div&gt;
+          &lt;/div&gt;
+
+&lt;!-- END OUTPUT from &#039;themes/contrib/wxt_bootstrap/templates/field/field.html.twig&#039; --&gt;
+
+
+
+&lt;!-- THEME DEBUG --&gt;
+&lt;!-- THEME HOOK: &#039;links__node&#039; --&gt;
+&lt;!-- FILE NAME SUGGESTIONS:
+   ▪️ links--node.html.twig
+   ▪️ links--node.html.twig
+   ✅ links.html.twig
+--&gt;
+&lt;!-- BEGIN OUTPUT from &#039;themes/contrib/wxt_bootstrap/templates/system/links.html.twig&#039; --&gt;
+
+&lt;!-- END OUTPUT from &#039;themes/contrib/wxt_bootstrap/templates/system/links.html.twig&#039; --&gt;
+
+
+
+&lt;!-- THEME DEBUG --&gt;
+&lt;!-- THEME HOOK: &#039;field&#039; --&gt;
+&lt;!-- FILE NAME SUGGESTIONS:
+   ▪️ field--node--field-link--recently-posted.html.twig
+   ▪️ field--node--field-link.html.twig
+   ▪️ field--node--recently-posted.html.twig
+   ▪️ field--field-link.html.twig
+   ▪️ field--link.html.twig
+   ✅ field.html.twig
+--&gt;
+&lt;!-- BEGIN OUTPUT from &#039;themes/contrib/wxt_bootstrap/templates/field/field.html.twig&#039; --&gt;
+
+  &lt;div class=&quot;field field--name-field-link field--type-link field--label-above&quot;&gt;
+    &lt;div class=&quot;field--label&quot;&gt;Link&lt;/div&gt;
+              &lt;div class=&quot;field--item&quot;&gt;&lt;a href=&quot;/en/guidance/guidance-library/osfi-expects-institutions-accelerate-post-quantum-cryptography-pqc-migration&quot;&gt;/en/guidance/guidance-library/osfi-expects-institutions-accelerate-post-quantum…&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+&lt;!-- END OUTPUT from &#039;themes/contrib/wxt_bootstrap/templates/field/field.html.twig&#039; --&gt;
+
+</description>
+  <pubDate>Thu, 10 Dec 2026 14:40:07 +0000</pubDate>
+    <dc:creator>author@example.invalid</dc:creator>
+    <guid isPermaLink="false">3680 at https://www.osfi-bsif.gc.ca</guid>
+    </item>
+<item>
+  <title>Life Income Funds, Restricted Life Income Funds, and Variable Benefits Accounts</title>
+  <link>https://www.osfi-bsif.gc.ca/en/life-income-funds-restricted-life-income-funds-variable-benefits-accounts-1</link>
+  <description>
+
+&lt;!-- THEME DEBUG --&gt;
+&lt;!-- THEME HOOK: &#039;field&#039; --&gt;
+&lt;!-- FILE NAME SUGGESTIONS:
+   ▪️ field--node--title--recently-posted.html.twig
+   ✅ field--node--title.html.twig
+   ▪️ field--node--recently-posted.html.twig
+   ▪️ field--title.html.twig
+   ▪️ field--string.html.twig
+   ▪️ field.html.twig
+--&gt;
+&lt;!-- BEGIN OUTPUT from &#039;core/modules/node/templates/field--node--title.html.twig&#039; --&gt;
+
+&lt;span&gt;Life Income Funds, Restricted Life Income Funds, and Variable Benefits Accounts&lt;/span&gt;
+
+&lt;!-- END OUTPUT from &#039;core/modules/node/templates/field--node--title.html.twig&#039; --&gt;
+
+
+
+&lt;!-- THEME DEBUG --&gt;
+&lt;!-- THEME HOOK: &#039;field&#039; --&gt;
+&lt;!-- FILE NAME SUGGESTIONS:
+   ▪️ field--node--uid--recently-posted.html.twig
+   ✅ field--node--uid.html.twig
+   ▪️ field--node--recently-posted.html.twig
+   ▪️ field--uid.html.twig
+   ▪️ field--entity-reference.html.twig
+   ▪️ field.html.twig
+--&gt;
+&lt;!-- BEGIN OUTPUT from &#039;core/modules/node/templates/field--node--uid.html.twig&#039; --&gt;
+
+&lt;span&gt;
+
+&lt;!-- THEME DEBUG --&gt;
+&lt;!-- THEME HOOK: &#039;username&#039; --&gt;
+&lt;!-- BEGIN OUTPUT from &#039;core/modules/user/templates/username.html.twig&#039; --&gt;
+&lt;span&gt;author@example.invalid&lt;/span&gt;
+&lt;!-- END OUTPUT from &#039;core/modules/user/templates/username.html.twig&#039; --&gt;
+
+&lt;/span&gt;
+
+&lt;!-- END OUTPUT from &#039;core/modules/node/templates/field--node--uid.html.twig&#039; --&gt;
+
+
+
+&lt;!-- THEME DEBUG --&gt;
+&lt;!-- THEME HOOK: &#039;field&#039; --&gt;
+&lt;!-- FILE NAME SUGGESTIONS:
+   ▪️ field--node--created--recently-posted.html.twig
+   ✅ field--node--created.html.twig
+   ▪️ field--node--recently-posted.html.twig
+   ▪️ field--created.html.twig
+   ▪️ field.html.twig
+--&gt;
+&lt;!-- BEGIN OUTPUT from &#039;core/modules/node/templates/field--node--created.html.twig&#039; --&gt;
+
+&lt;span&gt;
+
+&lt;!-- THEME DEBUG --&gt;
+&lt;!-- THEME HOOK: &#039;time&#039; --&gt;
+&lt;!-- BEGIN OUTPUT from &#039;core/modules/system/templates/time.html.twig&#039; --&gt;
+&lt;time datetime=&quot;2026-12-10T09:29:59-05:00&quot; title=&quot;Thursday, December 10, 2026 - 09:29&quot;&gt;Thu, 12/10/2026 - 09:29&lt;/time&gt;
+
+&lt;!-- END OUTPUT from &#039;core/modules/system/templates/time.html.twig&#039; --&gt;
+
+&lt;/span&gt;
+
+&lt;!-- END OUTPUT from &#039;core/modules/node/templates/field--node--created.html.twig&#039; --&gt;
+
+
+
+&lt;!-- THEME DEBUG --&gt;
+&lt;!-- THEME HOOK: &#039;field&#039; --&gt;
+&lt;!-- FILE NAME SUGGESTIONS:
+   ▪️ field--node--field-date--recently-posted.html.twig
+   ▪️ field--node--field-date.html.twig
+   ▪️ field--node--recently-posted.html.twig
+   ▪️ field--field-date.html.twig
+   ▪️ field--datetime.html.twig
+   ✅ field.html.twig
+--&gt;
+&lt;!-- BEGIN OUTPUT from &#039;themes/contrib/wxt_bootstrap/templates/field/field.html.twig&#039; --&gt;
+
+  &lt;div class=&quot;field field--name-field-date field--type-datetime field--label-inline&quot;&gt;
+    &lt;div class=&quot;field--label&quot;&gt;Date&lt;/div&gt;
+              &lt;div class=&quot;field--item&quot;&gt;
+
+&lt;!-- THEME DEBUG --&gt;
+&lt;!-- THEME HOOK: &#039;time&#039; --&gt;
+&lt;!-- BEGIN OUTPUT from &#039;core/modules/system/templates/time.html.twig&#039; --&gt;
+&lt;time datetime=&quot;2026-12-10T12:00:00Z&quot;&gt;December 10, 2026&lt;/time&gt;
+
+&lt;!-- END OUTPUT from &#039;core/modules/system/templates/time.html.twig&#039; --&gt;
+
+&lt;/div&gt;
+          &lt;/div&gt;
+
+&lt;!-- END OUTPUT from &#039;themes/contrib/wxt_bootstrap/templates/field/field.html.twig&#039; --&gt;
+
+
+
+&lt;!-- THEME DEBUG --&gt;
+&lt;!-- THEME HOOK: &#039;links__node&#039; --&gt;
+&lt;!-- FILE NAME SUGGESTIONS:
+   ▪️ links--node.html.twig
+   ▪️ links--node.html.twig
+   ✅ links.html.twig
+--&gt;
+&lt;!-- BEGIN OUTPUT from &#039;themes/contrib/wxt_bootstrap/templates/system/links.html.twig&#039; --&gt;
+
+&lt;!-- END OUTPUT from &#039;themes/contrib/wxt_bootstrap/templates/system/links.html.twig&#039; --&gt;
+
+
+
+&lt;!-- THEME DEBUG --&gt;
+&lt;!-- THEME HOOK: &#039;field&#039; --&gt;
+&lt;!-- FILE NAME SUGGESTIONS:
+   ▪️ field--node--field-link--recently-posted.html.twig
+   ▪️ field--node--field-link.html.twig
+   ▪️ field--node--recently-posted.html.twig
+   ▪️ field--field-link.html.twig
+   ▪️ field--link.html.twig
+   ✅ field.html.twig
+--&gt;
+&lt;!-- BEGIN OUTPUT from &#039;themes/contrib/wxt_bootstrap/templates/field/field.html.twig&#039; --&gt;
+
+  &lt;div class=&quot;field field--name-field-link field--type-link field--label-above&quot;&gt;
+    &lt;div class=&quot;field--label&quot;&gt;Link&lt;/div&gt;
+              &lt;div class=&quot;field--item&quot;&gt;&lt;a href=&quot;/en/supervision/pensions/administering-pension-plans/guidance-topic/life-income-funds-restricted-life-income-funds-variable-benefits-accounts#tbl1&quot;&gt;/en/supervision/pensions/administering-pension-plans/guidance-topic/life-income…&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+&lt;!-- END OUTPUT from &#039;themes/contrib/wxt_bootstrap/templates/field/field.html.twig&#039; --&gt;
+
+</description>
+  <pubDate>Thu, 10 Dec 2026 14:29:59 +0000</pubDate>
+    <dc:creator>author@example.invalid</dc:creator>
+    <guid isPermaLink="false">3679 at https://www.osfi-bsif.gc.ca</guid>
+    </item>
+
+
+<!-- END OUTPUT from 'core/modules/views/templates/views-view-row-rss.html.twig' -->
+
+
+  </channel>
+</rss>
+
+<!-- END OUTPUT from 'core/modules/views/templates/views-view-rss.html.twig' -->
+

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+  <channel>
+    <title>checkpoint-research (trimmed)</title>
+    <item>
+		<title>21st December– Threat Intelligence Report</title>
+		<link>https://research.checkpoint.com/2026/21st-december-threat-intelligence-report/</link>
+		<pubDate>Mon, 21 Dec 2026 17:23:50 +0000</pubDate>
+		<guid isPermaLink="false">https://research.checkpoint.com/?p=33944</guid>
+
+					<description><![CDATA[<p>For the latest discoveries in cyber research for the week of 21st December, please download our Threat Intelligence Bulletin. TOP ATTACKS AND BREACHES The U.S. Social Security Administration suspended digital]]></description>
+					
+		
+		
+			</item>
+    <item>
+		<title>One Exploit, Many Actors: Inside the First 34 Hours of CVE-2026-142748 Attacks on IIS</title>
+		<link>https://research.checkpoint.com/2026/one-exploit-many-actors-inside-the-first-34-hours-of-cve-2026-142748-attacks-on-iis/</link>
+		<pubDate>Wed, 16 Dec 2026 15:07:30 +0000</pubDate>
+		<guid isPermaLink="false">https://research.checkpoint.com/?p=33880</guid>
+
+					<description><![CDATA[<p>Key Findings&#160; The Vulnerability&#160; CVE-2026-142748 lets an unauthenticated attacker run code on an IIS server that hosts ASP.NET Framework applications. A single GET request combines a cookieless session]]></description>
+					
+		
+		
+			</item>
+    <item>
+		<title>14th December– Threat Intelligence Report</title>
+		<link>https://research.checkpoint.com/2026/14th-december-threat-intelligence-report/</link>
+		<pubDate>Mon, 14 Dec 2026 15:52:09 +0000</pubDate>
+		<guid isPermaLink="false">https://research.checkpoint.com/?p=33886</guid>
+
+					<description><![CDATA[<p>For the latest discoveries in cyber research for the week of 14th December, please download our Threat Intelligence Bulletin. TOP ATTACKS AND BREACHES Attackers targeted Greek state IT infrastructure supporting]]></description>
+					
+		
+		
+			</item>
+    <item>
+		<title>Zero Trust Is Not Enough for AI Security: How Agents Fail Together </title>
+		<link>https://research.checkpoint.com/2026/zero-trust-is-not-enough-for-ai-security-how-agents-fail-together/</link>
+		<pubDate>Thu, 10 Dec 2026 15:38:28 +0000</pubDate>
+		<guid isPermaLink="false">https://research.checkpoint.com/?p=33853</guid>
+
+					<description><![CDATA[<p>As organizations move from individual AI agents to interconnected systems where agents communicate, delegate tasks and make decisions together, securing each agent individually no longer guarantees the safety of the]]></description>
+					
+		
+		
+			</item>
+  </channel>
+</rss>

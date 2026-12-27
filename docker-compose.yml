@@ -1,0 +1,75 @@
+# No extra Linux privileges, a read-only system, a limit on processes, and logs that cannot fill the disk.
+x-hardening: &hardening
+  cap_drop: [ALL]
+  security_opt: ['no-new-privileges:true']
+  read_only: true
+  tmpfs: ['/tmp:size=64m,mode=1777,noexec,nosuid,nodev']
+  pids_limit: 200
+  logging:
+    driver: json-file
+    options: { max-size: '10m', max-file: '3' }
+
+services:
+  threatintel-web:
+    <<: *hardening
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: web
+    container_name: threatintel-web
+    # Highest seen: 535 MB, in the first count of the landscape charts.
+    mem_limit: 1g
+    ports:
+      # Loopback only: the app has no login. Do not publish it on other interfaces.
+      - "127.0.0.1:3000:3000"
+    environment:
+      - NODE_ENV=production
+      - DATA_DIR=/app/data
+      - SECTOR_CONFIG_PATH=/app/sector.config.yaml
+      - NVD_API_KEY=${NVD_API_KEY:-}
+      - GITHUB_TOKEN=${GITHUB_TOKEN:-}
+      # Optional and paid: the CLAUDE API chat in the daily brief. Web container only.
+      - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY:-}
+      - CHAT_MODEL_SIMPLE=${CHAT_MODEL_SIMPLE:-}
+      - CHAT_MODEL_ANALYSIS=${CHAT_MODEL_ANALYSIS:-}
+      - CHAT_BUDGET_USD=${CHAT_BUDGET_USD:-}
+      # Optional self-hosted CIRCL AIL Framework bridge (dormant when blank)
+      - AIL_API_URL=${AIL_API_URL:-}
+      - AIL_API_KEY=${AIL_API_KEY:-}
+    volumes:
+      # Edit ./sector.config.yaml on your host to instantly switch or tune the sector
+      - ./sector.config.yaml:/app/sector.config.yaml:ro
+      - threatintel_data:/app/data
+      # Daily copies of the database. They stay when the volume is deleted.
+      - ./backups:/app/backups
+    restart: unless-stopped
+
+  threatintel-sync:
+    <<: *hardening
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: web
+    container_name: threatintel-sync
+    mem_limit: 256m
+    depends_on:
+      threatintel-web:
+        condition: service_healthy
+    environment:
+      - THREATINTEL_INTERNAL_URL=http://threatintel-web:3000
+      # Slow sources only (RSS: research feeds; VULN: NVD, advisories, EPSS, dark).
+      # The CVE list, CISA KEV and news feeds are always checked every 5 minutes.
+      - SYNC_INTERVAL_RSS_MINUTES=${SYNC_INTERVAL_RSS_MINUTES:-15}
+      - SYNC_INTERVAL_VULN_MINUTES=${SYNC_INTERVAL_VULN_MINUTES:-30}
+    command: ["node", "scripts/sync-daemon.mjs"]
+    # Replaces the image's web check: healthy while sync attempts stay on schedule.
+    healthcheck:
+      test: ["CMD", "node", "scripts/sync-daemon.mjs", "--check"]
+      interval: 30s
+      timeout: 10s
+      start_period: 30s
+      retries: 3
+    restart: unless-stopped
+
+volumes:
+  threatintel_data:

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>elastic-security-labs (trimmed)</title>
+    <item>
+    <title><![CDATA[Hunting AI agent abuse with NVIDIA OpenShell and Elastic Security]]></title>
+    <description><![CDATA[Follow an AI agent request through NVIDIA OpenShell policy and see which audit fields Elastic Security uses to detect signs of AI agent abuse, including blocked API writes and suspicious egress.]]></description>
+    <link>https://www.elastic.co/security-labs/threat-command/nvidia-openshell-ai-agent-abuse</link>
+    <guid isPermaLink="false">nvidia-openshell-ai-agent-abuse</guid>
+    <pubDate>Tue, 22 Dec 2026 15:20:07 GMT</pubDate>
+  </item>
+    <item>
+    <title><![CDATA[SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm capabilities]]></title>
+    <description><![CDATA[Elastic Security Labs Threat Command tracks SUOMIRAT, a new Rust-based backdoor delivered via ClickFix lures using the traffic distribution system, KongTuke, in REF1732.]]></description>
+    <link>https://www.elastic.co/security-labs/threat-command/suomirat-rust-backdoor-clickfix-kongtuke</link>
+    <guid isPermaLink="false">suomirat-rust-backdoor-clickfix-kongtuke</guid>
+    <pubDate>Fri, 18 Dec 2026 23:42:23 GMT</pubDate>
+  </item>
+    <item>
+    <title><![CDATA[Agentic telemetry is evolving; are your security detections keeping up?]]></title>
+    <description><![CDATA[Agentic telemetry grows faster than most SOCs notice, as AI vendors keep adding agent, MCP, and guardrail fields. Inventory those datasets by capability, close collection gaps, and strengthen the security detections you]]></description>
+    <link>https://www.elastic.co/security-labs/threat-command/agentic-telemetry-security-detections</link>
+    <guid isPermaLink="false">agentic-telemetry-security-detections</guid>
+    <pubDate>Thu, 17 Dec 2026 16:39:46 GMT</pubDate>
+  </item>
+    <item>
+    <title><![CDATA[How the Elastic InfoSec team collects Linux security telemetry from 2 million containers a day with Auditbeat]]></title>
+    <description><![CDATA[The Auditbeat detections our SIEM runs, the zero day they caught, how our SRE teams deploy it on Kubernetes and Terraform, and a starter config you can run on your own Linux servers.]]></description>
+    <link>https://www.elastic.co/security-labs/blog/auditbeat-linux-cloud-server-monitoring</link>
+    <guid isPermaLink="false">auditbeat-linux-cloud-server-monitoring</guid>
+    <pubDate>Wed, 16 Dec 2026 15:30:00 GMT</pubDate>
+  </item>
+  </channel>
+</rss>

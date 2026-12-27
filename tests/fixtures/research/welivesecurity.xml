@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0">
+  <channel>
+    <title>welivesecurity (trimmed)</title>
+    <item>
+      <link>https://www.eset.com/blog/en/business-topics/threat-landscape/attack-surface-management/</link>
+      <guid>https://www.eset.com/blog/en/business-topics/threat-landscape/attack-surface-management/</guid>
+      <title>What is attack surface management (ASM)?</title>
+      <description>Your attack surface never stands still, and neither should your defenses.</description>
+      <pubDate>Tue, 22 Dec 2026 09:51:35 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/2026/12-26/surface-1920x1080.png</image>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/business-topics/threat-landscape/ai-quantum-computers/</link>
+      <guid>https://www.eset.com/blog/en/business-topics/threat-landscape/ai-quantum-computers/</guid>
+      <title>AI, quantum computers and your encryption: What changed and what to do now</title>
+      <description>AI models found new cracks in the math behind encryption, governments told organizations to hurry, and big tech pulled its deadlines forward. Here is what happened, how worried you should be, and what to do about it.</description>
+      <pubDate>Mon, 21 Dec 2026 15:07:49 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/2026/12-26/crypography-1920x1080.jpg</image>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/business-topics/prevention-and-awareness/malicious-ai-skills-agent-security-risks/</link>
+      <guid>https://www.eset.com/blog/en/business-topics/prevention-and-awareness/malicious-ai-skills-agent-security-risks/</guid>
+      <title>We analyzed 900,000 AI skills. 3,000 were malicious</title>
+      <description>AI lets businesses build more with less, even without technical expertise. But what happens when the ability to create technology outpaces the ability to secure it?</description>
+      <pubDate>Mon, 21 Dec 2026 10:00:00 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/images/2026/12-2026/malicious-ai-1920x1080.png</image>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/business-topics/prevention-and-awareness/patching-dilemma-which-vulnerabilities-should-business-fix-first/</link>
+      <guid>https://www.eset.com/blog/en/business-topics/prevention-and-awareness/patching-dilemma-which-vulnerabilities-should-business-fix-first/</guid>
+      <title>The patching dilemma: Which vulnerabilities should your business fix first?</title>
+      <description>The answer may often depend as much on the cost of interrupting a business operation as on the severity of the vulnerability itself.</description>
+      <pubDate>Fri, 18 Dec 2026 10:30:30 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/2026/12-26/vulnerabilities-prioritization-patching-management.jpg</image>
+    </item>
+  </channel>
+</rss>

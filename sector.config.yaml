@@ -1,0 +1,746 @@
+# ============================================================================
+# BISO THREAT INTEL TERMINAL — SINGLE-FILE SECTOR CONFIGURATION
+# ============================================================================
+# Edit `active_sector` below to switch the entire terminal to another sector,
+# OR customize the active profile directly in this file.
+# Saving this file automatically hot-reloads and re-scores all CVEs, KEVs,
+# advisories, RSS news wire items, vendor heatmaps, regulatory triggers, and
+# BISO Morning Brief prompts — no rebuild or container restart required.
+# ============================================================================
+
+active_sector: financial-pc-insurance
+
+# AI threat radar: rules shared by every sector. A sector's own ai_radar adds terms and
+# may replace a topic's recommended action. `terms` match alone; `terms_with_ai` match only
+# when one of `ai_terms` also appears. Matching is whole-word, so list plurals separately.
+ai_radar:
+  ai_terms: ["AI", "LLM", "LLMs", "GPT", "ChatGPT", "GenAI", "artificial intelligence", "language model", "language models", "machine learning", "chatbot", "chatbots", "agentic"]
+  topics:
+    ai_attacks:
+      terms: ["deepfake", "deepfakes", "voice cloning", "AI-powered attack", "AI-powered attacks", "AI-generated phishing", "AI-powered cyberattack", "AI-powered cyberattacks", "AI-assisted attack", "AI-assisted attacks", "AI-assisted cyberattack", "AI-assisted cyberattacks", "AI-assisted campaign", "AI-driven attack", "AI-driven attacks", "AI-enabled attack", "AI-enabled attacks", "agentic attack", "agentic attacks", "agentic attacker", "agentic attackers", "attacker uses AI", "attackers use AI", "attackers using AI", "hackers use AI", "adversaries use AI", "adversaries use agentic AI", "agentic threat activity", "agentic swarm", "agentic offensive framework", "agentic offensive frameworks", "attackers used AI", "attackers are using AI", "attackers abuse AI", "hackers used AI", "hackers using AI", "hackers are using AI", "hackers abuse AI", "threat actors use AI", "threat actors used AI", "threat actors using AI", "threat actors are using AI", "threat actors abuse AI", "cybercriminals use AI", "cybercriminals used AI", "cybercriminals using AI", "cybercriminals are using AI", "cybercriminals abuse AI", "adversaries used AI", "adversaries using AI", "adversaries are using AI", "adversaries abuse AI", "criminals use AI", "criminals used AI", "criminals using AI", "criminals are using AI", "criminals abuse AI", "scammers use AI", "scammers used AI", "scammers using AI", "scammers are using AI", "scammers abuse AI", "used AI tools in the attack", "AI-assisted zero-day attacks", "AI-generated malware", "AI-generated attack", "AI-generated attacks", "uses AI to plan its own attacks", "AI-powered phishing", "AI-powered malware", "AI-powered scams", "AI threat tracker", "AI-driven cyberattacks", "AI-enabled fraud"]
+      terms_with_ai: ["phishing", "vishing", "scam", "scams", "fraud", "malware", "ransomware", "social engineering", "impersonation"]
+      recommended_action:
+        action: "Require a call back to a known number before acting on payment, credential or access requests made by voice, video or email."
+        owner: "SOC / Fraud Prevention"
+    ai_tools:
+      terms: ["WormGPT", "FraudGPT", "GhostGPT", "Xanthorox", "HexStrike", "PromptLock", "SpamGPT", "malicious LLM", "malicious LLMs", "agentic offensive framework", "agentic offensive frameworks", "CyberStrikeAI", "ARTEX"]
+      terms_with_ai: ["phishing kit", "phishing kits", "phishing-as-a-service", "malware-as-a-service", "attack tool", "attack tools", "jailbroken", "offensive framework", "offensive frameworks", "attack framework", "attack frameworks"]
+      recommended_action:
+        action: "Check that email, endpoint and identity detections cover the techniques these tools automate, and close the gaps."
+        owner: "Detection Engineering / SOC"
+    frontier:
+      terms: ["frontier model", "frontier models", "frontier AI", "AIxCC", "GPT-6 Cyber", "GPT-6.2 Cyber", "AI finds more flaws", "flaws found by its AI", "flaws found by AI", "bugs found by AI", "vulnerabilities found by AI", "AI-discovered vulnerabilities", "AI-found vulnerabilities", "AI scanner"]
+      terms_with_ai: ["vulnerability discovery", "vulnerability research", "exploit generation", "exploit development", "cyber capability", "cyber capabilities", "penetration testing", "OSS Scanner", "cyber-capable", "cyber-critical"]
+      recommended_action:
+        action: "Review whether patch and mitigation times still hold if AI shortens the time from disclosure to exploit."
+        owner: "Vulnerability Mgmt / BISO"
+    ai_targets:
+      terms: ["prompt injection", "prompt injections", "MCP server", "MCP servers", "Model Context Protocol", "LLMjacking", "tool poisoning", "LangChain", "Langflow", "Ollama", "vLLM", "LLM applications", "MCP scans", "malicious AI model", "AI-related security incidents", "SQL Copilot", "AI Guardrails", "attacks on AI infrastructure"]
+      terms_with_ai: ["jailbreak", "jailbreaks", "data poisoning", "model poisoning", "model weights", "system prompt", "training data", "Hugging Face", "AI agent permissions"]
+      recommended_action:
+        action: "List the AI assistants and agents in use, limit what they can access, and test those that read outside content for prompt injection."
+        owner: "AppSec / AI Platform Owner"
+    ai_governance:
+      terms: ["EU AI Act", "AI Act", "NIST AI RMF", "ISO 42001", "AI governance", "AI regulation"]
+      terms_with_ai: ["regulator", "regulators", "legislation", "executive order"]
+      recommended_action:
+        action: "Compare current AI use with the new rule or guidance, and record gaps with an owner and a date."
+        owner: "GRC / Legal"
+
+sectors:
+  financial-pc-insurance:
+    name: "Financial Services & P&C Insurance"
+    short_code: "FIN-P&C"
+    accent_color: "#FF9900"
+    biso_persona: >
+      Business Information Security Officer (BISO) for a Financial Services and
+      Property & Casualty (P&C) Insurance enterprise. Prioritize threats affecting
+      claims processing & underwriting availability, policyholder NPI/PII protection,
+      third-party MGA/TPA/broker/reinsurer supply chains, wire & claims payment fraud,
+      core insurance/banking platforms, and strict regulatory breach reporting clocks
+      (NYDFS 23 NYCRR 500, NAIC MDL-668, SEC 8-K Item 1.05, GLBA, PCI-DSS, SOX, DORA).
+    sla_targets:
+      kev_days: 14
+      critical_days: 7
+      high_days: 30
+    regulations:
+      - code: "NYDFS-500"
+        name: "NYDFS 23 NYCRR Part 500"
+        reporting_window: "72 hours"
+        description: "NY Department of Financial Services cybersecurity regulation for licensed insurers & banks."
+        keywords: ["nydfs", "23 nycrr", "insurance", "financial", "mfa", "extortion", "ransomware", "third-party", "ciso"]
+      - code: "NAIC-668"
+        name: "NAIC Insurance Data Security Model Law"
+        reporting_window: "3 business days"
+        description: "State insurance commissioner notification for cybersecurity events impacting policyholders."
+        keywords: ["insurance", "policyholder", "insurer", "claims", "underwriting", "naic", "broker", "mga", "carrier"]
+      - code: "SEC-8K"
+        name: "SEC Reg S-K Item 1.05"
+        reporting_window: "4 business days"
+        description: "Material cybersecurity incident disclosure for public financial & insurance firms."
+        keywords: ["material", "public company", "sec", "breach", "ransomware", "outage", "extortion", "disclosure", "8-k"]
+      - code: "GLBA"
+        name: "GLBA Safeguards Rule"
+        reporting_window: "30 days (FTC)"
+        description: "Protection of customer Nonpublic Personal Information (NPI) in financial institutions."
+        keywords: ["glba", "financial", "npi", "customer data", "pii", "ssn", "bank", "lending", "insurance", "data breach"]
+      - code: "PCI-DSS"
+        name: "PCI-DSS v4.0"
+        reporting_window: "Immediate / Card Brand"
+        description: "Cardholder data security across premium billing, portals, and payment gateways."
+        keywords: ["payment", "cardholder", "pci", "billing", "skimmer", "e-commerce", "pos", "checkout", "web application"]
+      - code: "SOX-ITGC"
+        name: "SOX IT General Controls"
+        reporting_window: "Audit / Material Weakness"
+        description: "Access and change integrity over financial reporting, actuarial, and ERP systems."
+        keywords: ["erp", "sap", "oracle", "active directory", "privileged", "identity", "ledger", "financial reporting", "domain controller"]
+      - code: "DORA"
+        name: "EU Digital Operational Resilience Act"
+        reporting_window: "4h / 24h / 72h"
+        description: "ICT operational resilience and third-party provider risk for global insurers & banks."
+        keywords: ["dora", "ict", "third-party", "resilience", "cloud", "financial", "reinsurance", "outage", "supply chain"]
+    vendors_and_tech:
+      critical:
+        - "guidewire"
+        - "duck creek"
+        - "majesco"
+        - "applied systems"
+        - "vertafore"
+        - "microsoft"
+        - "exchange"
+        - "entra"
+        - "active directory"
+        - "okta"
+        - "palo alto"
+        - "pan-os"
+        - "fortinet"
+        - "fortios"
+        - "cisco"
+        - "citrix"
+        - "netscaler"
+        - "ivanti"
+        - "moveit"
+        - "goanywhere"
+        - "salesforce"
+        - "sap"
+        - "oracle"
+        - "fis"
+        - "fiserv"
+        - "swift"
+      high:
+        - "vmware"
+        - "esxi"
+        - "snowflake"
+        - "servicenow"
+        - "crowdstrike"
+        - "splunk"
+        - "workday"
+        - "aws"
+        - "azure"
+        - "zscaler"
+        - "f5"
+        - "big-ip"
+        - "checkpoint"
+        - "sonicwall"
+        - "veeam"
+        - "commvault"
+        - "sharepoint"
+        - "chrome"
+        - "linux"
+        - "openssl"
+    keywords:
+      critical:
+        - "insurance"
+        - "insurer"
+        - "property and casualty"
+        - "p&c"
+        - "underwriting"
+        - "claims"
+        - "policyholder"
+        - "reinsurance"
+        - "actuarial"
+        - "financial services"
+        - "banking"
+        - "fintech"
+        - "swift"
+        - "wire fraud"
+        - "ransomware"
+        - "zero-day"
+        - "0-day"
+        - "actively exploited"
+        - "remote code execution"
+        - "authentication bypass"
+      high:
+        - "broker"
+        - "mga"
+        - "third-party administrator"
+        - "supply chain"
+        - "managed file transfer"
+        - "business email compromise"
+        - "credential"
+        - "extortion"
+        - "data exfiltration"
+        - "data breach"
+        - "vpn"
+        - "firewall"
+        - "sso"
+        - "identity"
+        - "help desk"
+        - "social engineering"
+      medium:
+        - "phishing"
+        - "malware"
+        - "infostealer"
+        - "botnet"
+        - "ddos"
+        - "cloud misconfiguration"
+        - "api vulnerability"
+        - "privilege escalation"
+        - "sql injection"
+        - "backdoor"
+    threat_actors:
+      - "Scattered Spider"
+      - "UNC3944"
+      - "Cl0p"
+      - "Clop"
+      - "LockBit"
+      - "Akira"
+      - "RansomHub"
+      - "ALPHV"
+      - "BlackCat"
+      - "Play"
+      - "FIN7"
+      - "FIN8"
+      - "Lazarus"
+      - "TA505"
+      - "Medusa"
+      - "Qilin"
+      - "DragonForce"
+    cwe_focus:
+      - "CWE-78"
+      - "CWE-502"
+      - "CWE-89"
+      - "CWE-287"
+      - "CWE-22"
+      - "CWE-94"
+      - "CWE-798"
+      - "CWE-918"
+      - "CWE-306"
+    scoring_weights:
+      kev_bonus: 35
+      cvss_max: 25
+      epss_max: 20
+      vendor_critical: 28
+      vendor_high: 16
+      keyword_critical: 20
+      keyword_high: 11
+      keyword_medium: 5
+      threat_actor: 22
+      regulatory: 10
+      recency_24h: 10
+      recency_72h: 5
+    feeds:
+      include_global_feeds: true
+      sector_rss:
+        - id: "insurance-journal-cyber"
+          name: "Insurance Journal"
+          url: "https://www.insurancejournal.com/rss/news/"
+          category: "sector-news"
+          filter_keywords: ["cyber", "ransomware", "breach", "hack", "security", "fraud", "data", "outage", "nydfs", "naic", "phishing", "extortion", "vulnerability"]
+      exclude_feeds: []
+    ai_radar:
+      topics:
+        ai_attacks:
+          recommended_action:
+            action: "Require a call back to a known number before changing bank details or releasing claims and wire payments."
+            owner: "Claims Operations / Fraud Prevention"
+        ai_governance:
+          terms: ["NAIC model bulletin"]
+          terms_with_ai: ["NAIC", "NYDFS", "model risk"]
+          recommended_action:
+            action: "Check that AI used in underwriting, pricing and claims has an owner, testing records and vendor oversight ready for regulators."
+            owner: "GRC / Model Risk"
+    dark_intel:
+      sector_activities:
+        - "financial"
+        - "finance"
+        - "insurance"
+        - "banking"
+        - "fintech"
+        - "accounting"
+        - "business services"
+        - "real estate"
+        - "legal"
+      # Ready to configure when needed — add your org, domains, or TPA/MGA partners
+      # to fire P0 [DIRECT HIT] alerts on dark leaks and in the AIL Triage Scanner.
+      leak_watch:
+        org_names: []
+        domains: []
+        third_party_watch: []
+        custom_regex: []
+        enabled_detectors: ["credentials", "api_keys", "credit_cards", "iban", "crypto", "onion", "emails", "pgp", "cves", "phones"]
+      # Rules to suggest when a leak holds this data. `leak_watch` is a hit on the lists above.
+      leak_rules:
+        PCI-DSS: ["credit_cards"]
+        GLBA: ["iban", "credentials"]
+        NYDFS-500: ["iban", "credentials", "api_keys", "leak_watch"]
+        NAIC-668: ["iban", "credentials"]
+        SEC-8K: ["api_keys", "leak_watch"]
+        DORA: ["api_keys", "leak_watch"]
+        LAW-25: ["sin", "health_id", "bank_account", "birth_date", "credit_cards", "credentials"]
+        PIPEDA: ["sin", "health_id", "bank_account", "birth_date", "credit_cards", "credentials"]
+        AMF: ["leak_watch"]
+        OSFI-INCIDENT: ["leak_watch"]
+
+    # Legal changes shown in F6 REGULATORS, the brief and ASK. This section never changes scores.
+    # Terms match whole words; a term of two capitals (EU, US) matches only as capitals.
+    regulatory_watch:
+      jurisdictions:
+        QUEBEC: ["Quebec", "Québec", "Law 25", "Loi 25", "AMF", "CAI"]
+        CANADA: ["Canada", "Canadian", "OSFI", "PIPEDA", "Bill C-8", "Bill C-36", "Ontario", "Alberta", "British Columbia"]
+        EU: ["EU", "European Union", "European Commission", "GDPR", "DORA", "EDPB", "NIS2", "AI Act", "CJEU"]
+        US: ["US", "U.S.", "United States", "FTC", "SEC", "NYDFS", "CCPA", "California", "CalPrivacy", "HHS", "HIPAA", "CISA", "OCC", "Colorado", "Connecticut", "New York"]
+      news_places: { QUEBEC: ["Quebec", "Québec"], CANADA: ["Canada", "Canadian"] }
+      relevance: ["cyber", "cybersecurity", "cyber security", "cyberattack", "cyberattacks", "cyber incident", "cyber incidents", "cyber resilience", "privacy", "personal information", "personal data", "consumer data", "data protection", "data breach", "data breaches", "security incident", "security incidents", "incident reporting", "information security", "ransomware", "post-quantum", "third-party risk", "operational resilience", "technology and cyber", "technology risk", "ICT", "DORA", "NIS2", "NIS 2", "GDPR", "AI Act", "confidentiality incident", "incident de confidentialité", "incidents de confidentialité", "renseignements personnels", "vie privée", "cybersécurité", "fuite de données", "biométrie", "anonymisation", "moissonnage", "données personnelles", "Loi 25", "Law 25"]
+      sources:
+        osfi: { jurisdiction: CANADA, kind: official, hosts: ["osfi-bsif.gc.ca"] }
+        cai: { jurisdiction: QUEBEC, kind: official, hosts: ["cai.gouv.qc.ca"] }
+        parliament-bills: { jurisdiction: CANADA, kind: official, hosts: ["parl.ca"] }
+        public-safety-canada: { jurisdiction: CANADA, kind: official, hosts: ["canada.ca"] }
+        eba: { jurisdiction: EU, kind: official, hosts: ["eba.europa.eu"] }
+        eiopa: { jurisdiction: EU, kind: official, hosts: ["eiopa.europa.eu"] }
+        esma: { jurisdiction: EU, kind: official, hosts: ["esma.europa.eu"] }
+        edpb: { jurisdiction: EU, kind: official, hosts: ["edpb.europa.eu"] }
+        ec-digital: { jurisdiction: EU, kind: official, hosts: ["digital-strategy.ec.europa.eu"] }
+        federal-register: { jurisdiction: US, kind: official, hosts: ["federalregister.gov"] }
+        ftc: { jurisdiction: US, kind: official, hosts: ["ftc.gov"] }
+        occ: { jurisdiction: US, kind: official, hosts: ["occ.gov"] }
+        osler: { kind: law_firm, hosts: ["osler.com"] }
+        dentons-data: { kind: law_firm, hosts: ["dentonsdata.com"] }
+        data-protection-report: { kind: law_firm, hosts: ["dataprotectionreport.com"] }
+        hunton: { kind: law_firm, hosts: ["hunton.com"] }
+      type_words:
+        enforcement: ["fine", "fines", "fined", "penalty", "penalties", "settlement", "settlements", "settle", "settles", "charges", "sue", "sues", "lawsuit", "amende", "sanctions"]
+        proposed: ["proposes", "proposed", "proposal", "consults", "consultation", "call for evidence", "request for comment", "request for comments", "request for information", "draft", "first reading", "second reading", "projet de loi", "projet de règlement"]
+        adopted: ["adopted", "adopts regulation", "adopts the regulation", "royal assent", "enacted", "not yet in force", "will come into force", "will enter into force", "will take effect", "will be in force", "to come into force", "into force on the twentieth day", "into force 20 days", "into force twenty days", "to take effect", "entrera en vigueur", "entreront en vigueur", "adopté", "adoptée"]
+        in_force: ["comes into force", "came into force", "now in force", "in force", "enters into force", "entered into force", "starts to apply", "takes effect", "took effect", "en vigueur"]
+        final_rule: ["final rule", "final rules", "finalizes", "finalises", "final regulation"]
+        guidance: ["guidance", "guideline", "guidelines", "bulletin", "advisory", "Q&As", "opinion", "recommendation", "recommendations", "lignes directrices", "guide"]
+        royal_assent: ["royal assent"]
+      deadline_words: ["effective", "into force", "in force", "take effect", "takes effect", "into force on", "in force on", "take effect on", "takes effect on", "apply from", "applies from", "comply by", "compliance date", "comments by", "comment by", "comments due", "comment period ends", "consultation closes", "deadline", "en vigueur le", "d'ici le"]
+      card_jurisdictions: { NYDFS-500: US, NAIC-668: US, SEC-8K: US, GLBA: US, SOX-ITGC: US, DORA: EU }
+      actions:
+        "IN FORCE": { text: "Confirm that controls and reporting steps meet the rule now in force:", owner: "GRC / Legal" }
+        "FINAL RULE": { text: "Plan compliance work and name an owner for the final rule:", owner: "GRC / Legal" }
+        ADOPTED: { text: "Assess the gaps and the timeline for the adopted text:", owner: "GRC / Legal" }
+        PROPOSED: { text: "Assess the impact and decide whether to comment on the proposal:", owner: "BISO / Legal" }
+        GUIDANCE: { text: "Compare current practice with the guidance:", owner: "BISO / GRC" }
+        ENFORCEMENT: { text: "Check that the failure behind this enforcement cannot happen here:", owner: "BISO / Compliance" }
+        COMMENTARY: { text: "Read the commentary and note any effect on obligations:", owner: "BISO / Legal" }
+        NOTICE: { text: "Review the notice:", owner: "BISO" }
+      monthly_check:
+        text: "Check the AMF site for new cyber and incident publications"
+        owner: "BISO / GRC"
+        url: "https://lautorite.qc.ca/"
+      rules:
+        - code: "AMF"
+          name: "AMF regulation on information security incident management and reporting"
+          jurisdiction: QUEBEC
+          terms: ["AMF", "Autorité des marchés financiers"]
+          status: "IN FORCE"
+          since: "2025-04-23"
+          facts:
+            - "Report to the AMF within 24 hours of the internal report to officers or managers."
+            - "Update every 3 days."
+            - "Final report within 30 days of the resolution notice."
+            - "Applies to insurers operating in Quebec."
+          source: { name: "Osler", url: "https://www.osler.com/en/insights/updates/quebec-amf-information-security-incident-reporting-regime-financial-institutions/" }
+          checked: "2026-12-26"
+          secondary: true
+          link: "https://lautorite.qc.ca/"
+        - code: "OSFI-INCIDENT"
+          name: "OSFI Technology and Cyber Security Incident Reporting advisory"
+          jurisdiction: CANADA
+          terms: ["OSFI", "Technology and Cyber Security Incident"]
+          status: "IN FORCE"
+          since: "2021-08-13"
+          facts: ["Report within 24 hours, or sooner if possible.", "P&C insurers are included."]
+          source: { name: "OSFI", url: "https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/technology-cyber-security-incident-reporting" }
+          checked: "2026-12-26"
+        - code: "LAW-25"
+          name: "Quebec Law 25 (private sector act, P-39.1)"
+          jurisdiction: QUEBEC
+          terms: ["Law 25", "Loi 25"]
+          topics: ["confidentiality incident", "incident de confidentialité"]
+          status: "IN FORCE"
+          facts:
+            - "A confidentiality incident with a risk of serious injury is reported to the CAI and the people affected promptly; there is no fixed number of hours."
+            - "Keep a register of incidents."
+          source: { name: "Commission d'accès à l'information", url: "https://www.cai.gouv.qc.ca/" }
+          checked: "2026-12-26"
+        - code: "OSFI-B-13"
+          name: "OSFI Guideline B-13: technology and cyber risk"
+          jurisdiction: CANADA
+          terms: ["OSFI", "B-13"]
+          topics: ["cryptography", "post-quantum"]
+          status: "GUIDELINE"
+          facts: ["OSFI guideline on technology and cyber risk."]
+          source: { name: "OSFI", url: "https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/technology-cyber-risk-management" }
+          checked: "2026-12-26"
+        - code: "OSFI-E-21"
+          name: "OSFI Guideline E-21: operational resilience"
+          jurisdiction: CANADA
+          terms: ["OSFI", "E-21"]
+          status: "GUIDELINE"
+          facts: ["OSFI guideline on operational risk management and resilience."]
+          source: { name: "OSFI", url: "https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/operational-risk-management-resilience-guideline" }
+          checked: "2026-12-26"
+      pending:
+        - code: "C-8"
+          name: "Bill C-8 (S.C. 2026, c. 9), cyber security"
+          jurisdiction: CANADA
+          terms: ["C-8"]
+          status: "Royal assent 2026-06-15; critical systems part not confirmed in force"
+          facts:
+            - "Royal assent on 2026-06-15 (Parliament)."
+            - "Its Critical Cyber Systems Protection Act part was reported as not yet in force in October 2026."
+          source: { name: "Parliament of Canada", url: "https://www.parl.ca/legisinfo/en/bill/45-1/C-8" }
+          checked: "2026-12-26"
+          secondary: true
+        - code: "C-36"
+          name: "Bill C-36, Protecting Privacy and Consumer Data Act"
+          jurisdiction: CANADA
+          terms: ["C-36"]
+          status: "Second reading; not law"
+          facts: ["At second reading in the House of Commons."]
+          source: { name: "Parliament of Canada", url: "https://www.parl.ca/legisinfo/en/bill/45-1/C-36" }
+          checked: "2026-12-26"
+        - code: "EU-OMNIBUS"
+          name: "EU Digital Omnibus: one entry point for incident reports"
+          jurisdiction: EU
+          terms: ["Digital Omnibus"]
+          status: "Not adopted"
+          facts: ["Not adopted as of October 2026."]
+          source: { name: "Secondary source" }
+          checked: "2026-12-26"
+          secondary: true
+
+  healthcare:
+    name: "Healthcare & Life Sciences"
+    short_code: "HLTH"
+    accent_color: "#00D4FF"
+    biso_persona: >
+      Business Information Security Officer (BISO) for a Healthcare Delivery & Life Sciences
+      organization. Prioritize clinical continuity, EHR/medical device safety, PHI protection,
+      and HIPAA / HITECH / HHS OCR breach notification obligations.
+    sla_targets:
+      kev_days: 14
+      critical_days: 7
+      high_days: 30
+    regulations:
+      - code: "HIPAA"
+        name: "HIPAA Security & Breach Notification Rule"
+        reporting_window: "60 days (HHS OCR)"
+        description: "Protection of Electronic Protected Health Information (ePHI)."
+        keywords: ["hipaa", "phi", "ephi", "healthcare", "hospital", "patient", "medical", "ocr", "breach"]
+      - code: "FDA-524B"
+        name: "FDA Medical Device Cybersecurity"
+        reporting_window: "Immediate Safety Review"
+        description: "Connected medical device vulnerability management and safety reporting."
+        keywords: ["medical device", "fda", "infusion", "imaging", "clinical", "dicom", "hl7", "iot"]
+      - code: "HITECH"
+        name: "HITECH Act"
+        reporting_window: "60 days"
+        description: "Business Associate liability and health data breach notification."
+        keywords: ["business associate", "clearinghouse", "billing", "ehr", "third-party", "health"]
+    vendors_and_tech:
+      critical: ["epic", "cerner", "oracle health", "meditech", "change healthcare", "optum", "philips", "ge healthcare", "siemens healthineers", "microsoft", "citrix", "ivanti", "fortinet", "palo alto", "cisco", "okta", "moveit"]
+      high: ["vmware", "servicenow", "workday", "veeam", "crowdstrike", "splunk", "linux", "openssl"]
+    keywords:
+      critical: ["healthcare", "hospital", "patient", "clinical", "ehr", "medical device", "phi", "ephi", "pharmacy", "ransomware", "zero-day", "actively exploited", "remote code execution"]
+      high: ["health system", "clinic", "biotech", "pharma", "claims", "billing", "extortion", "data breach", "vpn", "authentication bypass"]
+      medium: ["phishing", "malware", "infostealer", "supply chain", "privilege escalation"]
+    threat_actors: ["ALPHV", "BlackCat", "LockBit", "Rhysida", "Qilin", "RansomHub", "Royal", "BlackSuit", "Akira", "BianLian"]
+    cwe_focus: ["CWE-78", "CWE-287", "CWE-502", "CWE-89", "CWE-798", "CWE-306"]
+    scoring_weights:
+      kev_bonus: 35
+      cvss_max: 25
+      epss_max: 20
+      vendor_critical: 28
+      vendor_high: 16
+      keyword_critical: 20
+      keyword_high: 11
+      keyword_medium: 5
+      threat_actor: 22
+      regulatory: 10
+      recency_24h: 10
+      recency_72h: 5
+    feeds:
+      include_global_feeds: true
+      sector_rss: []
+      exclude_feeds: []
+    ai_radar:
+      topics:
+        ai_attacks:
+          recommended_action:
+            action: "Verify callers through a known number before resetting clinical accounts or releasing patient data."
+            owner: "IT Service Desk / Privacy Office"
+        ai_governance:
+          terms_with_ai: ["FDA", "HIPAA", "HHS"]
+          recommended_action:
+            action: "List the clinical systems and medical devices that use AI, and confirm who approves changes to them."
+            owner: "Clinical Engineering / Compliance"
+    dark_intel:
+      sector_activities:
+        - "healthcare"
+        - "health"
+        - "hospital"
+        - "medical"
+        - "pharma"
+        - "biotech"
+        - "life sciences"
+      leak_watch:
+        org_names: []
+        domains: []
+        third_party_watch: []
+        custom_regex: []
+        enabled_detectors: ["credentials", "api_keys", "credit_cards", "iban", "crypto", "onion", "emails", "pgp", "cves", "phones"]
+      leak_rules:
+        HIPAA: ["iban", "credentials"]
+
+  technology-saas:
+    name: "Technology & Cloud SaaS"
+    short_code: "TECH-SAAS"
+    accent_color: "#00E676"
+    biso_persona: >
+      Business Information Security Officer (BISO) for a Cloud-Native Technology & SaaS
+      company. Prioritize CI/CD supply chain security, cloud IAM, Kubernetes/container
+      isolation, API & multi-tenant data protection, and SOC 2 / ISO 27001 / GDPR obligations.
+    sla_targets:
+      kev_days: 7
+      critical_days: 7
+      high_days: 21
+    regulations:
+      - code: "SOC2"
+        name: "AICPA SOC 2 Type II"
+        reporting_window: "Customer SLA / Audit"
+        description: "Trust Services Criteria for security, availability, and confidentiality."
+        keywords: ["saas", "multi-tenant", "cloud", "access control", "availability", "outage", "soc 2"]
+      - code: "GDPR"
+        name: "EU GDPR Article 33"
+        reporting_window: "72 hours"
+        description: "Personal data breach notification to EU supervisory authorities."
+        keywords: ["gdpr", "personal data", "pii", "breach", "europe", "data leak", "exfiltration"]
+      - code: "ISO-27001"
+        name: "ISO/IEC 27001"
+        reporting_window: "ISMS Review"
+        description: "Information security management controls and vulnerability SLAs."
+        keywords: ["vulnerability", "patch", "supply chain", "dependency", "compliance"]
+    vendors_and_tech:
+      critical: ["aws", "azure", "gcp", "kubernetes", "docker", "github", "gitlab", "okta", "cloudflare", "snowflake", "datadog", "terraform", "npm", "pypi", "nodejs", "openssl", "nginx", "envoy", "postgres"]
+      high: ["atlassian", "jira", "confluence", "slack", "salesforce", "stripe", "auth0", "linux", "golang", "python", "react", "nextjs"]
+    keywords:
+      critical: ["supply chain", "ci/cd", "github actions", "kubernetes", "container escape", "cloud", "iam", "oauth", "ssrf", "zero-day", "remote code execution", "authentication bypass", "npm", "pypi"]
+      high: ["api", "graphql", "token", "secret", "saas", "tenant", "privilege escalation", "deserialization", "backdoor"]
+      medium: ["phishing", "infostealer", "ddos", "misconfiguration", "sql injection"]
+    threat_actors: ["Lapsus$", "Scattered Spider", "Lazarus", "APT29", "Midnight Blizzard", "UNC5537", "ShinyHunters"]
+    cwe_focus: ["CWE-918", "CWE-502", "CWE-287", "CWE-78", "CWE-94", "CWE-798", "CWE-22"]
+    scoring_weights:
+      kev_bonus: 35
+      cvss_max: 25
+      epss_max: 20
+      vendor_critical: 28
+      vendor_high: 16
+      keyword_critical: 20
+      keyword_high: 11
+      keyword_medium: 5
+      threat_actor: 22
+      regulatory: 10
+      recency_24h: 10
+      recency_72h: 5
+    feeds:
+      include_global_feeds: true
+      sector_rss: []
+      exclude_feeds: []
+    ai_radar:
+      topics:
+        ai_targets:
+          recommended_action:
+            action: "Limit what AI coding agents and MCP servers can reach in source code, build pipelines and cloud accounts, and review their tokens."
+            owner: "Platform Security / DevOps"
+        ai_governance:
+          terms_with_ai: ["GDPR", "SOC 2", "ISO 27001"]
+    dark_intel:
+      sector_activities:
+        - "technology"
+        - "software"
+        - "it"
+        - "cloud"
+        - "telecom"
+        - "communications"
+        - "internet"
+      leak_watch:
+        org_names: []
+        domains: []
+        third_party_watch: []
+        custom_regex: []
+        enabled_detectors: ["credentials", "api_keys", "credit_cards", "iban", "crypto", "onion", "emails", "pgp", "cves", "phones"]
+      leak_rules:
+        SOC2: ["api_keys", "leak_watch"]
+        GDPR: ["iban", "credentials"]
+
+  energy-ot:
+    name: "Energy, Utilities & OT Infrastructure"
+    short_code: "ENG-OT"
+    accent_color: "#FFD60A"
+    biso_persona: >
+      Business Information Security Officer (BISO) for an Energy & Critical Infrastructure
+      enterprise. Prioritize OT/ICS/SCADA operational safety, IT-OT boundary defense,
+      nation-state pre-positioning, and NERC CIP / TSA / CIRCIA reporting obligations.
+    sla_targets:
+      kev_days: 14
+      critical_days: 14
+      high_days: 30
+    regulations:
+      - code: "NERC-CIP"
+        name: "NERC CIP Standards"
+        reporting_window: "1h / 24h (E-ISAC)"
+        description: "Bulk Electric System cyber security incident reporting and BES Cyber System protection."
+        keywords: ["nerc", "cip", "electric", "grid", "substation", "scada", "ics", "ot", "energy", "utility"]
+      - code: "CIRCIA"
+        name: "CISA CIRCIA Reporting"
+        reporting_window: "72 hours / 24h ransom"
+        description: "Critical infrastructure covered cyber incident and ransomware payment reporting."
+        keywords: ["critical infrastructure", "cisa", "ransomware", "ics", "pipeline", "water", "energy"]
+    vendors_and_tech:
+      critical: ["siemens", "rockwell", "schneider electric", "honeywell", "abb", "ge vernova", "emerson", "aveva", "fortinet", "cisco", "palo alto", "ivanti", "microsoft"]
+      high: ["moxa", "hikvision", "vmware", "citrix", "linux", "modbus", "dnp3", "opc"]
+    keywords:
+      critical: ["ics", "scada", "plc", "ot", "operational technology", "energy", "utility", "grid", "pipeline", "substation", "critical infrastructure", "ransomware", "zero-day", "wiper"]
+      high: ["industrial", "firmware", "modbus", "remote access", "vpn", "firewall", "pre-positioning", "living off the land"]
+      medium: ["phishing", "malware", "credential", "privilege escalation", "ddos"]
+    threat_actors: ["Volt Typhoon", "Sandworm", "APT44", "Chernovite", "FrostyGoop", "CyberAv3ngers", "LockBit", "BlackBasta"]
+    cwe_focus: ["CWE-78", "CWE-287", "CWE-798", "CWE-306", "CWE-119", "CWE-787"]
+    scoring_weights:
+      kev_bonus: 35
+      cvss_max: 25
+      epss_max: 20
+      vendor_critical: 28
+      vendor_high: 16
+      keyword_critical: 20
+      keyword_high: 11
+      keyword_medium: 5
+      threat_actor: 22
+      regulatory: 10
+      recency_24h: 10
+      recency_72h: 5
+    feeds:
+      include_global_feeds: true
+      sector_rss:
+        - id: "cisa-ics-advisories"
+          name: "CISA ICS Advisories"
+          url: "https://www.cisa.gov/cybersecurity-advisories/ics-advisories.xml"
+          category: "advisory"
+      exclude_feeds: []
+    ai_radar:
+      topics:
+        frontier:
+          recommended_action:
+            action: "Confirm that internet-facing and remote access systems at the IT-OT boundary can be isolated quickly when no patch window is available."
+            owner: "OT Security / Operations"
+        ai_governance:
+          terms_with_ai: ["NERC", "FERC", "CIRCIA", "TSA"]
+          recommended_action:
+            action: "Confirm that no AI tool can act on OT systems without human approval, and record the exceptions."
+            owner: "OT Security / Compliance"
+    dark_intel:
+      sector_activities:
+        - "energy"
+        - "utilities"
+        - "oil"
+        - "gas"
+        - "manufacturing"
+        - "industrial"
+        - "construction"
+        - "transportation"
+      leak_watch:
+        org_names: []
+        domains: []
+        third_party_watch: []
+        custom_regex: []
+        enabled_detectors: ["credentials", "api_keys", "credit_cards", "iban", "crypto", "onion", "emails", "pgp", "cves", "phones"]
+
+  retail-ecommerce:
+    name: "Retail & E-Commerce"
+    short_code: "RETAIL"
+    accent_color: "#FF6B9D"
+    biso_persona: >
+      Business Information Security Officer (BISO) for a Retail & E-Commerce enterprise.
+      Prioritize checkout/POS uptime, web skimming (Magecart), customer account takeover,
+      supply-chain logistics disruptions, and PCI-DSS v4.0 / CCPA / state breach laws.
+    sla_targets:
+      kev_days: 14
+      critical_days: 7
+      high_days: 30
+    regulations:
+      - code: "PCI-DSS"
+        name: "PCI-DSS v4.0"
+        reporting_window: "Immediate / Acquirer"
+        description: "Payment card & checkout script integrity requirements (6.4.3 / 11.6.1)."
+        keywords: ["pci", "payment", "cardholder", "skimmer", "magecart", "pos", "checkout", "e-commerce"]
+      - code: "CCPA-CPRA"
+        name: "CCPA / State Breach Laws"
+        reporting_window: "Expedient / 30-45 days"
+        description: "Consumer PII protection and statutory breach liability."
+        keywords: ["consumer", "pii", "customer data", "breach", "credential stuffing", "loyalty"]
+    vendors_and_tech:
+      critical: ["shopify", "magento", "adobe commerce", "salesforce commerce", "sap", "stripe", "adyen", "cloudflare", "akamai", "fastly", "microsoft", "okta", "fortinet", "cisco", "palo alto", "citrix"]
+      high: ["wordpress", "woocommerce", "oracle", "snowflake", "servicenow", "vmware", "ivanti"]
+    keywords:
+      critical: ["retail", "e-commerce", "ecommerce", "pos", "point of sale", "magecart", "skimmer", "checkout", "payment", "gift card", "ransomware", "zero-day", "remote code execution"]
+      high: ["supply chain", "logistics", "warehouse", "account takeover", "credential stuffing", "loyalty", "customer data", "data breach"]
+      medium: ["phishing", "bot", "ddos", "sql injection", "xss"]
+    threat_actors: ["FIN7", "Magecart", "Scattered Spider", "Cl0p", "LockBit", "Akira", "ShinyHunters"]
+    cwe_focus: ["CWE-89", "CWE-79", "CWE-287", "CWE-502", "CWE-78", "CWE-22"]
+    scoring_weights:
+      kev_bonus: 35
+      cvss_max: 25
+      epss_max: 20
+      vendor_critical: 28
+      vendor_high: 16
+      keyword_critical: 20
+      keyword_high: 11
+      keyword_medium: 5
+      threat_actor: 22
+      regulatory: 10
+      recency_24h: 10
+      recency_72h: 5
+    feeds:
+      include_global_feeds: true
+      sector_rss: []
+      exclude_feeds: []
+    ai_radar:
+      topics:
+        ai_attacks:
+          recommended_action:
+            action: "Review login, gift card and refund controls against automated account takeover and faked customer contacts."
+            owner: "Fraud Prevention / E-Commerce"
+        ai_governance:
+          terms_with_ai: ["CCPA", "CPRA", "FTC", "PCI"]
+    dark_intel:
+      sector_activities:
+        - "retail"
+        - "consumer"
+        - "e-commerce"
+        - "ecommerce"
+        - "hospitality"
+        - "food"
+        - "logistics"
+      leak_watch:
+        org_names: []
+        domains: []
+        third_party_watch: []
+        custom_regex: []
+        enabled_detectors: ["credentials", "api_keys", "credit_cards", "iban", "crypto", "onion", "emails", "pgp", "cves", "phones"]
+      leak_rules:
+        PCI-DSS: ["credit_cards"]

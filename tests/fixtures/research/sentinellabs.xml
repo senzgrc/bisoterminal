@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:atom="http://www.w3.org/2005/Atom"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:slash="http://purl.org/rss/1.0/modules/slash/">
+  <channel>
+    <title>sentinellabs (trimmed)</title>
+    <item>
+    <title>LABScon26 Replay | Cybermaxxing Models: Why Flexing Offensive Muscles Teaches Us How To Defend In The Age Of AI</title>
+    <link>https://www.sentinelone.com/labs/labscon26-replay-cybermaxxing-models-why-flexing-offensive-muscles-teaches-us-how-to-defend-in-the-age-of-ai/</link>
+    <pubDate>Wed, 16 Dec 2026 14:00:00 +0000</pubDate>
+    <guid isPermaLink="false">bltc0fc737d0dedfdd0</guid>
+    <description><![CDATA[AI benchmarks measure what models could do at their best. Martin Wendiggensen asks what attacks look like when threat actors pick cheap open-weights AI.]]></description>
+  </item>
+    <item>
+    <title>LABScon26 Replay | Chips on the Move: Export Controls, Evasion, and the Race for Compute</title>
+    <link>https://www.sentinelone.com/labs/labscon26-replay-chips-on-the-move-export-controls-evasion-and-the-race-for-compute/</link>
+    <pubDate>Wed, 02 Dec 2026 14:00:03 +0000</pubDate>
+    <guid isPermaLink="false">blt94447ccd18a08b5c</guid>
+    <description><![CDATA[Melissa Griffith asks when diverted chips become a strategic threat, contrasting drone parts in Ukraine with the uncertain flow of AI compute into China.]]></description>
+  </item>
+    <item>
+    <title>Blinding LLM Agents | Open-Source Tool Aims to Defeat AI-Assisted Reverse Engineering</title>
+    <link>https://www.sentinelone.com/labs/blinding-llm-agents-open-source-tool-aims-to-defeat-ai-assisted-reverse-engineering/</link>
+    <pubDate>Mon, 30 Nov 2026 14:00:00 +0000</pubDate>
+    <guid isPermaLink="false">blt8e29af53bfd9e6f6</guid>
+    <description><![CDATA[An open-source tool built to defeat AI-assisted reverse engineering slows but fails to stop analysis, and its traps can double as detection signatures.]]></description>
+  </item>
+    <item>
+    <title>LABScon26 Replay | Governing Just-in-Time Intelligence: AI, Dual-Use Capabilities, and the Limits of Guardrails</title>
+    <link>https://www.sentinelone.com/labs/labscon26-replay-governing-just-in-time-intelligence-ai-dual-use-capabilities-and-the-limits-of-guardrails/</link>
+    <pubDate>Wed, 18 Nov 2026 14:00:00 +0000</pubDate>
+    <guid isPermaLink="false">bltdf4d8210842e3e18</guid>
+    <description><![CDATA[ICRC’s Mauro Vignati argues AI guardrails can’t fix a deeper problem: a 70-year-old distribution model now applied to dual-use cognitive capabilities.]]></description>
+  </item>
+  </channel>
+</rss>

@@ -1,0 +1,58 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<rss
+  version="2.0">
+  <channel>
+    <title>LEGISinfo - Bills</title>
+    <link>https://www.parl.ca/legisinfo/en/bills/rss</link>
+    <description>Parliament of Canada - Bills - RSS</description>
+    <language>en</language>
+    <copyright>2026 Parliament of Canada</copyright>
+    <lastBuildDate>Sat, 26 Dec 2026 01:31:54 -0500</lastBuildDate>
+    <image>
+      <url>https://www.parl.ca/legisinfo/images/favicons/favicon-32x32.png</url>
+      <title>LEGISinfo - Bills</title>
+      <link>https://www.parl.ca/legisinfo/en/bills/rss</link>
+    </image>
+    <item>
+      <guid
+        isPermaLink="true">https://www.parl.ca/legisinfo/en/bill/45-1/S-1</guid>
+      <link>https://www.parl.ca/legisinfo/en/bill/45-1/S-1</link>
+      <title>S-1 (45-1) - An Act relating to railways</title>
+      <description>Latest activity: Introduction and first reading on May 27, 2025 (Senate)</description>
+      <pubDate>Mon, 26 May 2025 20:00:00 -0400</pubDate>
+    </item>
+<item>
+      <guid
+        isPermaLink="true">https://www.parl.ca/legisinfo/en/bill/45-1/S-2</guid>
+      <link>https://www.parl.ca/legisinfo/en/bill/45-1/S-2</link>
+      <title>S-2 (45-1) - An Act to amend the Indian Act (new registration entitlements)</title>
+      <description>Latest activity: Second reading and referral to committee on February 27, 2026 (House of Commons)</description>
+      <pubDate>Fri, 27 Feb 2026 10:00:00 -0500</pubDate>
+    </item>
+<item>
+      <guid
+        isPermaLink="true">https://www.parl.ca/legisinfo/en/bill/45-1/S-3</guid>
+      <link>https://www.parl.ca/legisinfo/en/bill/45-1/S-3</link>
+      <title>S-3 (45-1) - An Act to amend the Weights and Measures Act, the Electricity and Gas Inspection Act, the Weights and Measures Regulations and the Electricity and Gas Inspection Regulations</title>
+      <description>Latest activity: Second reading and referral to committee on December 4, 2026 (House of Commons)</description>
+      <pubDate>Fri, 04 Dec 2026 07:40:00 -0500</pubDate>
+    </item>
+<item>
+      <guid
+        isPermaLink="true">https://www.parl.ca/legisinfo/en/bill/45-1/C-8</guid>
+      <link>https://www.parl.ca/legisinfo/en/bill/45-1/C-8</link>
+      <title>C-8 (45-1) - An Act respecting cyber security, amending the Telecommunications Act and making consequential amendments to other Acts</title>
+      <description>Latest activity: Royal assent on June 15, 2026 (Senate)</description>
+      <pubDate>Mon, 15 Jun 2026 06:15:00 -0400</pubDate>
+    </item>
+<item>
+      <guid
+        isPermaLink="true">https://www.parl.ca/legisinfo/en/bill/45-1/C-36</guid>
+      <link>https://www.parl.ca/legisinfo/en/bill/45-1/C-36</link>
+      <title>C-36 (45-1) - An Act to enact the Protecting Privacy and Consumer Data Act, to amend the Personal Information Protection and Electronic Documents Act and to make amendments to other Acts</title>
+      <description>Latest activity: Debate at second reading on November 30, 2026 (House of Commons)</description>
+      <pubDate>Mon, 30 Nov 2026 18:07:29 -0500</pubDate>
+    </item>
+
+  </channel>
+</rss>
