@@ -47,6 +47,13 @@ describe('ci-and-hardening', () => {
     expect(read('Dockerfile')).toMatch(/^FROM node:24-slim@sha256:[0-9a-f]{64} AS base$/m);
   });
 
+  it('Dependabot skips only new major versions of Node.js, never fixes', () => {
+    const updates = (parse(read('.github/dependabot.yml')) as any).updates as any[];
+    expect(updates.flatMap((u) => u.ignore ?? [])).toEqual(
+      ['@types/node', 'node'].map((name) => ({ 'dependency-name': name, 'update-types': ['version-update:semver-major'] }))
+    );
+  });
+
   it('ci-and-hardening-AC4 both containers are read-only and limited', () => {
     const { services } = parse(read('docker-compose.yml'), { merge: true }) as any;
     expect(Object.keys(services)).toHaveLength(2);
